@@ -182,6 +182,22 @@ footer {
     color: var(--color-primary);
 }
 
+.back-to-lab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.5rem;
+    font-size: var(--font-size-caption);
+    font-weight: var(--font-weight-button);
+    color: var(--color-text-muted);
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.back-to-lab:hover {
+    color: var(--color-primary);
+    transform: translateX(-4px);
+}
+
 .newsletter h3 {
     font-size: var(--font-size-body);
     font-weight: var(--font-weight-button);
@@ -270,5 +286,294 @@ footer {
 
     .hero-content h1 {
         font-size: 2.5rem;
+    }
+}
+
+/* --- RESPONSIVIDADE FINA (tablet e mobile) --- */
+html, body {
+    overflow-x: hidden;
+}
+
+img, svg, iframe {
+    max-width: 100%;
+    height: auto;
+}
+
+.hero-content h1 {
+    font-size: clamp(2.2rem, 6vw, var(--font-size-h1));
+}
+
+.feature-content h2 {
+    font-size: clamp(1.8rem, 5vw, var(--font-size-h2));
+}
+
+@media (max-width: 768px) {
+    .hero, .section-feature {
+        padding: 3.5rem 1.5rem;
+        gap: 2.5rem;
+    }
+
+    .container-nav-header {
+        padding: 0 1.5rem;
+    }
+
+    footer {
+        padding: 3rem 1.5rem;
+    }
+
+    .navigation-header ul li a,
+    .btn-header,
+    .footer-links a,
+    .back-to-lab {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .navigation-header {
+        display: block;
+    }
+
+    .navigation-header ul {
+        gap: 0.5rem 1.25rem;
+    }
+
+    .hero, .section-feature {
+        padding: 2.5rem 1.25rem;
+    }
+
+    .hero-content h1 {
+        font-size: 2.25rem;
+    }
+
+    .feature-content h2 {
+        font-size: 1.75rem;
+    }
+
+    .container-nav-header {
+        padding: 0 1.25rem;
+        gap: 1rem;
+    }
+
+    .btn-header {
+        width: 100%;
+        justify-content: center;
+    }
+
+    footer {
+        padding: 2.5rem 1.25rem;
+        gap: 2rem;
+    }
+
+    .newsletter-form {
+        width: 100%;
+    }
+}
+
+/* --- MENU MOBILE E REFINO DO FOOTER --- */
+.header-menu {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    border: 1px solid var(--color-primary);
+    border-radius: 8px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: var(--color-neutral-white);
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+.hero-content,
+.feature-content,
+.hero-image,
+.feature-image {
+    min-width: 0;
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+    .hero, .section-feature {
+        gap: 2.5rem;
+        padding: 4rem 1.5rem;
+    }
+
+    footer {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        align-items: start;
+        padding: 3rem 1.5rem;
+    }
+
+    .newsletter {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 1rem 0;
+    }
+
+    .container-nav-header {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0 1.25rem;
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .header-menu {
+        position: absolute;
+        top: calc(100% + 1rem);
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 0.5rem 1.25rem 1.25rem;
+        background-color: var(--color-secondary);
+        border-bottom: 2px solid var(--color-primary);
+        box-shadow: 0 16px 32px rgba(0, 0, 0, 0.35);
+        z-index: 50;
+    }
+
+    .header-menu.open {
+        display: flex;
+    }
+
+    .navigation-header ul {
+        flex-direction: column;
+        gap: 0;
+        width: 100%;
+    }
+
+    .navigation-header ul li a {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        min-height: 48px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .btn-header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        margin-top: 1rem;
+        text-align: center;
+    }
+
+    footer {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        align-items: start;
+        padding: 2.5rem 1.25rem;
+        text-align: left;
+    }
+
+    footer .footer-col {
+        width: 100%;
+        min-width: 0;
+        gap: 1rem;
+    }
+
+    footer .footer-col:first-child {
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-links a,
+    .back-to-lab {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+    }
+
+    .footer-col:first-child .back-to-lab {
+        justify-content: center;
+    }
+
+    .newsletter {
+        padding-top: 1.5rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .newsletter-form {
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .newsletter-form button {
+        width: 44px;
+        height: 44px;
+        flex-shrink: 0;
+    }
+}
+
+@media (min-width: 600px) and (max-width: 768px) {
+    footer {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    footer .footer-col:first-child,
+    .newsletter {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 0.75rem 0;
+    }
+
+    .hero, .section-feature {
+        gap: 2rem;
+    }
+
+    .hero-content, .feature-content {
+        width: 100%;
+    }
+
+    .btn-primary {
+        align-self: stretch;
+        text-align: center;
     }
 }

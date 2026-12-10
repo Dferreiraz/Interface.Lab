@@ -721,6 +721,16 @@ footer {
     color: var(--yellow);
 }
 
+.footer-links a.back-to-lab {
+    color: var(--yellow);
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-links a.back-to-lab:hover {
+    color: var(--white);
+    transform: translateX(-4px);
+}
+
 /* ── RESPONSIVO ── */
 @media (max-width: 900px) {
     .hero {
@@ -767,5 +777,265 @@ footer {
     }
     .feature-item:last-child {
         border-bottom: none;
+    }
+}
+
+/* ── PLACEHOLDERS DE IMAGEM (assets ausentes) ── */
+.phone-hero-placeholder {
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 28px;
+    background: radial-gradient(circle at 50% 30%, rgba(245, 216, 0, 0.18), rgba(17, 17, 17, 0.9) 65%);
+    border: 1px solid rgba(245, 216, 0, 0.25);
+}
+
+.phone-hero-placeholder svg {
+    width: 70%;
+    height: auto;
+}
+
+.phone-placeholder {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    background: radial-gradient(circle at 50% 35%, rgba(245, 216, 0, 0.14), rgba(17, 17, 17, 0.85) 70%);
+    border: 1px solid rgba(245, 216, 0, 0.18);
+    margin-bottom: 1.5rem;
+}
+
+.phone-placeholder svg {
+    width: 64px;
+    height: auto;
+}
+
+/* ── RESPONSIVIDADE FINA ── */
+html {
+    overflow-x: hidden;
+}
+
+@media (hover: none) and (pointer: coarse) {
+    body {
+        cursor: auto;
+    }
+
+    .cursor,
+    .cursor-ring {
+        display: none;
+    }
+}
+
+@media (max-width: 900px) {
+    nav {
+        height: auto;
+        min-height: 60px;
+        flex-wrap: wrap;
+        gap: 0.5rem 1rem;
+        padding: 0.6rem 5%;
+    }
+
+    .nav-logo {
+        font-size: 1.05rem;
+    }
+
+    .nav-links {
+        display: flex;
+        order: 3;
+        width: 100%;
+        gap: 1.25rem;
+        overflow-x: auto;
+        padding-bottom: 0.35rem;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-links li {
+        flex: 0 0 auto;
+    }
+
+    .nav-links a,
+    .btn-whatsapp {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .hero {
+        padding-top: 160px;
+    }
+
+    .hero-actions a,
+    .btn-cta-whatsapp {
+        min-height: 44px;
+    }
+}
+
+@media (max-width: 600px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-item {
+        border-right: none;
+        border-bottom: 1px solid rgba(245, 216, 0, 0.1);
+    }
+
+    .feature-item:last-child {
+        border-bottom: none;
+    }
+
+    .hero {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .section-brands,
+    .section-features,
+    .section-cta {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .section-cta {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: clamp(2.8rem, 14vw, 4rem);
+    }
+
+    .section-cta h2 {
+        font-size: clamp(2.4rem, 12vw, 4rem);
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 0.75rem 1.5rem;
+    }
+
+    .footer-links a.back-to-lab {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+}
+
+/* ── MENU HAMBÚRGUER MOBILE ── */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    border: 1px solid rgba(245, 216, 0, 0.35);
+    border-radius: var(--radius-sm);
+    background: transparent;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: var(--yellow);
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+.nav-cta-item {
+    display: none;
+}
+
+@media (max-width: 900px) {
+    nav {
+        height: 60px;
+        min-height: 60px;
+        flex-wrap: nowrap;
+        gap: 1rem;
+        padding: 0 5%;
+    }
+
+    .nav-logo {
+        font-size: 1.05rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .menu-toggle {
+        display: flex;
+        margin-left: auto;
+    }
+
+    .btn-whatsapp {
+        display: none;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        order: initial;
+        width: 100%;
+        gap: 0;
+        padding: 0.5rem 5% 1rem;
+        overflow: visible;
+        background: rgba(8, 8, 8, 0.98);
+        backdrop-filter: blur(16px);
+        border-bottom: 1px solid rgba(245, 216, 0, 0.15);
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        border-bottom: 1px solid rgba(245, 216, 0, 0.12);
+    }
+
+    .nav-links a {
+        display: flex;
+        align-items: center;
+        min-height: 48px;
+        font-size: 0.82rem;
+    }
+
+    .nav-cta-item {
+        display: block;
+    }
+
+    .nav-cta-item a {
+        color: #25d366;
+    }
+
+    .hero {
+        padding-top: 100px;
     }
 }

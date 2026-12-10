@@ -91,3 +91,23 @@ form.addEventListener('submit', (event) => {
     event.preventDefault();
     alert('Formulário enviado com sucesso! (Simulação)');
 });
+
+// ==========================================================================
+// MENU MOBILE
+// ==========================================================================
+const menuToggle = document.querySelector('.menu-toggle');
+const navMenu = document.querySelector('.nav-menu');
+
+menuToggle?.addEventListener('click', () => {
+    const isOpen = navMenu?.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.setAttribute('aria-label', isOpen ? 'Fechar menu' : 'Abrir menu');
+});
+
+document.querySelectorAll('.nav-menu .nav-link').forEach(link => {
+    link.addEventListener('click', () => {
+        navMenu?.classList.remove('open');
+        menuToggle?.setAttribute('aria-expanded', 'false');
+        menuToggle?.setAttribute('aria-label', 'Abrir menu');
+    });
+});

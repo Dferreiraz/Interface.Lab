@@ -27,6 +27,29 @@ body {
     margin-bottom: 2rem;
 }
 
+.footer {
+    margin-top: 2rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--glass-border);
+    text-align: center;
+}
+
+.back-to-lab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--text-muted);
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.back-to-lab:hover {
+    color: var(--text-main);
+    transform: translateY(-2px);
+}
+
 .header h1 {
     font-size: 1.8rem;
     font-weight: 700;
@@ -162,5 +185,38 @@ body {
     
     .result-item.full-width {
         grid-column: span 1;
+    }
+}
+
+/* --- RESPONSIVIDADE FINA --- */
+html, body {
+    overflow-x: hidden;
+}
+
+img, svg, iframe {
+    max-width: 100%;
+}
+
+.footer .back-to-lab,
+.input-group button,
+.input-group input {
+    min-height: 44px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 1rem;
+    }
+
+    .container {
+        padding: 1.25rem;
+    }
+
+    .header h1 {
+        font-size: 1.5rem;
+    }
+
+    .result-grid {
+        padding: 1rem;
     }
 }

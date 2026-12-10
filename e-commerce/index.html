@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>E-Commerce | MacBook Pro M1</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg">
     <link rel="stylesheet" href="./css/global.css">
     <link rel="stylesheet" href="./css/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,13 +19,18 @@
             <a href="#" class="logo">
                 <img src="./assets/img/logo.png" alt="E-Commerce Logo" class="footer-logo">
             </a>
-            <nav class="nav-menu">
+            <nav class="nav-menu" id="nav-menu">
                 <a href="#" class="nav-link">Home</a>
                 <a href="#" class="nav-link">Produtos</a>
                 <a href="#" class="nav-link">Sobre nós</a>
                 <a href="#" class="nav-link">Contato</a>
             </nav>
             <a href="#" class="btn-primary">Login</a>
+            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
     </header>
 
@@ -33,7 +39,7 @@
         <section class="product-section">
             <div class="container product-container">
                 <div class="product-image">
-                    <img src="./assets/img/Product.svg" alt="MacBook Pro M1 Space Gray">
+                    <img src="./assets/img/product.svg" alt="MacBook Pro M1 Space Gray">
                 </div>
                 
                 <div class="product-details">
@@ -121,13 +127,14 @@
     <footer class="footer">
         <div class="container footer-container">
             <div class="footer-brand">
-                <img src="./assets/img/logo.svg" alt="Logo" class="footer-logo">
+                <img src="./assets/img/logo.png" alt="Logo" class="footer-logo">
                 <p class="copyright">Copyright © 2025 E-Commerce ltd.<br>All rights reserved</p>
                 <div class="social-icons">
                     <a href="#" class="social-icon"><img src="./assets/img/website.svg" alt="Web"></a>
                     <a href="#" class="social-icon"><img src="./assets/img/twitter.svg" alt="Twitter"></a>
                     <a href="#" class="social-icon"><img src="./assets/img/youtube.svg" alt="Youtube"></a>
                 </div>
+                <a href="../index.html" class="back-to-lab">← Voltar ao Interface.Lab</a>
             </div>
 
             <div class="footer-links-grid">
