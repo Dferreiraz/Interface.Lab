@@ -811,3 +811,121 @@ footer {
     width: 64px;
     height: auto;
 }
+
+/* ── RESPONSIVIDADE FINA ── */
+html {
+    overflow-x: hidden;
+}
+
+@media (hover: none) and (pointer: coarse) {
+    body {
+        cursor: auto;
+    }
+
+    .cursor,
+    .cursor-ring {
+        display: none;
+    }
+}
+
+@media (max-width: 900px) {
+    nav {
+        height: auto;
+        min-height: 60px;
+        flex-wrap: wrap;
+        gap: 0.5rem 1rem;
+        padding: 0.6rem 5%;
+    }
+
+    .nav-logo {
+        font-size: 1.05rem;
+    }
+
+    .nav-links {
+        display: flex;
+        order: 3;
+        width: 100%;
+        gap: 1.25rem;
+        overflow-x: auto;
+        padding-bottom: 0.35rem;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-links li {
+        flex: 0 0 auto;
+    }
+
+    .nav-links a,
+    .btn-whatsapp {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .hero {
+        padding-top: 160px;
+    }
+
+    .hero-actions a,
+    .btn-cta-whatsapp {
+        min-height: 44px;
+    }
+}
+
+@media (max-width: 600px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-item {
+        border-right: none;
+        border-bottom: 1px solid rgba(245, 216, 0, 0.1);
+    }
+
+    .feature-item:last-child {
+        border-bottom: none;
+    }
+
+    .hero {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .section-brands,
+    .section-features,
+    .section-cta {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .section-cta {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: clamp(2.8rem, 14vw, 4rem);
+    }
+
+    .section-cta h2 {
+        font-size: clamp(2.4rem, 12vw, 4rem);
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 0.75rem 1.5rem;
+    }
+
+    .footer-links a.back-to-lab {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+}

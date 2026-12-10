@@ -645,3 +645,101 @@ a {
     flex-wrap: wrap;
   }
 }
+
+/* --- RESPONSIVIDADE FINA --- */
+html, body {
+  overflow-x: hidden;
+}
+
+img, svg, iframe {
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .header {
+    position: static;
+  }
+
+  .header-content {
+    gap: 12px;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+  }
+
+  .nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .hero {
+    padding: 60px 0 56px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2rem, 8vw, 2.5rem);
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+  }
+
+  .hero-buttons .btn,
+  .btn-whatsapp {
+    min-height: 44px;
+  }
+
+  .produtos,
+  .sobre,
+  .entrega,
+  .localizacao,
+  .contato {
+    padding: 64px 0;
+  }
+
+  .produtos-header {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .produtos-header h2 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .sobre h2,
+  .entrega h2,
+  .localizacao h2,
+  .contato-content h2 {
+    font-size: 26px;
+  }
+
+  .image-placeholder {
+    height: 220px;
+  }
+
+  .hero-image .image-placeholder {
+    height: 240px;
+  }
+
+  .footer-bottom .back-to-lab {
+    min-height: 44px;
+    align-items: center;
+  }
+}

@@ -970,4 +970,52 @@
     grid-template-rows: auto;
   }
 }
+
+/* ==================== RESPONSIVIDADE FINA ==================== */
+html, body {
+  overflow-x: hidden;
+}
+
+img, svg, iframe {
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-pad: 56px 0;
+  }
+
+  .mobile-menu a {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+
+  .footer__bottom-inner .back-to-lab {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero__title,
+  .hero__title-italic {
+    font-size: clamp(44px, 13vw, 64px);
+  }
+
+  .hero__content {
+    padding: 64px 20px;
+  }
+
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .academy__images {
+    height: 220px;
+  }
+
+  .footer__bottom-inner {
+    gap: 10px;
+  }
+}
  

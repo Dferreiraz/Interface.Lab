@@ -267,3 +267,42 @@ main {
     .section-head { align-items: flex-end; }
     .section-count { font-size: 0.72rem; }
 }
+
+/* ---------- Ajustes finos para telas pequenas ---------- */
+html, body {
+    overflow-x: hidden;
+}
+
+img, svg {
+    max-width: 100%;
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 2.5rem 0 1.75rem;
+    }
+
+    .logo h1 {
+        font-size: 1.9rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+
+    .tech-badge {
+        min-height: 44px;
+    }
+
+    .btn-primary,
+    .github-link {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    main {
+        padding: 2.5rem 0;
+    }
+}
