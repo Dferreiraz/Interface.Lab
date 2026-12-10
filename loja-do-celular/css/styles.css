@@ -929,3 +929,113 @@ html {
         align-items: center;
     }
 }
+
+/* ── MENU HAMBÚRGUER MOBILE ── */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    border: 1px solid rgba(245, 216, 0, 0.35);
+    border-radius: var(--radius-sm);
+    background: transparent;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: var(--yellow);
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+.nav-cta-item {
+    display: none;
+}
+
+@media (max-width: 900px) {
+    nav {
+        height: 60px;
+        min-height: 60px;
+        flex-wrap: nowrap;
+        gap: 1rem;
+        padding: 0 5%;
+    }
+
+    .nav-logo {
+        font-size: 1.05rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .menu-toggle {
+        display: flex;
+        margin-left: auto;
+    }
+
+    .btn-whatsapp {
+        display: none;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        order: initial;
+        width: 100%;
+        gap: 0;
+        padding: 0.5rem 5% 1rem;
+        overflow: visible;
+        background: rgba(8, 8, 8, 0.98);
+        backdrop-filter: blur(16px);
+        border-bottom: 1px solid rgba(245, 216, 0, 0.15);
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        border-bottom: 1px solid rgba(245, 216, 0, 0.12);
+    }
+
+    .nav-links a {
+        display: flex;
+        align-items: center;
+        min-height: 48px;
+        font-size: 0.82rem;
+    }
+
+    .nav-cta-item {
+        display: block;
+    }
+
+    .nav-cta-item a {
+        color: #25d366;
+    }
+
+    .hero {
+        padding-top: 100px;
+    }
+}
