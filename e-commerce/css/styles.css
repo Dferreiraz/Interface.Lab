@@ -287,6 +287,21 @@
     color: var(--color-primary);
 }
 
+.back-to-lab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-gray);
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.back-to-lab:hover {
+    color: var(--color-primary);
+    transform: translateX(-4px);
+}
+
 .footer-title {
     font-size: 18px;
     font-weight: 700;

@@ -69,6 +69,14 @@ ul, ol {
     /* E-Commerce */
     --ecommerce-green: #B0CB1F;
     --ecommerce-glow: rgba(176, 203, 31, 0.3);
+
+    /* Loja de Limpeza */
+    --limpeza-blue: #0066FF;
+    --limpeza-glow: rgba(0, 102, 255, 0.3);
+
+    /* Barbearia */
+    --barbearia-gold: #F5C518;
+    --barbearia-glow: rgba(245, 197, 24, 0.3);
 }
 
 /* ---------- Estilos Base ---------- */

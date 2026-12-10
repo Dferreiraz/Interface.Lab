@@ -54,7 +54,15 @@
         <div class="hero-visual">
             <div class="phone-container">
                 <div class="phone-glow"></div>
-                <img src="./assets/img/phone-hero.png" alt="Smartphone em destaque" class="phone-img">
+                <div class="phone-img phone-hero-placeholder" role="img" aria-label="Smartphone em destaque">
+                    <svg viewBox="0 0 120 240" aria-hidden="true">
+                        <rect x="6" y="6" width="108" height="228" rx="20" fill="#0b0b0b" stroke="#f5d800" stroke-width="2"/>
+                        <rect x="14" y="18" width="92" height="204" rx="12" fill="#f5d800" opacity=".08"/>
+                        <rect x="44" y="10" width="32" height="5" rx="2.5" fill="#f5d800" opacity=".5"/>
+                        <circle cx="60" cy="120" r="26" fill="none" stroke="#f5d800" stroke-width="2" opacity=".8"/>
+                        <path d="M48 120h24M60 108v24" stroke="#f5d800" stroke-width="2"/>
+                    </svg>
+                </div>
                 <div class="phone-frame"></div>
             </div>
         </div>
@@ -70,7 +78,13 @@
                 <h3 class="brand-name">iPhone Pro</h3>
                 <p class="brand-tagline">Além. Experimente o futuro da tecnologia móvel.</p>
                 <div class="brand-price">A partir de R$ 1.500</div>
-                <img src="./assets/img/iphone.png" alt="iPhone Pro" class="brand-phone-img">
+                <div class="brand-phone-img phone-placeholder" role="img" aria-label="iPhone Pro">
+                    <svg viewBox="0 0 60 110" aria-hidden="true">
+                        <rect x="3" y="3" width="54" height="104" rx="10" fill="#0b0b0b" stroke="#f5d800" stroke-width="1.5"/>
+                        <rect x="8" y="10" width="44" height="90" rx="6" fill="#f5d800" opacity=".08"/>
+                        <rect x="22" y="6" width="16" height="3" rx="1.5" fill="#f5d800" opacity=".5"/>
+                    </svg>
+                </div>
                 <button class="btn-buynow">Comprar Agora</button>
             </div>
 
@@ -79,7 +93,13 @@
                 <h3 class="brand-name">Samsung</h3>
                 <p class="brand-tagline">A linha S. Inovação que redefine o possível.</p>
                 <div class="brand-price">A partir de R$ 800</div>
-                <img src="./assets/img/samsung.png" alt="Samsung Galaxy" class="brand-phone-img">
+                <div class="brand-phone-img phone-placeholder" role="img" aria-label="Samsung Galaxy">
+                    <svg viewBox="0 0 60 110" aria-hidden="true">
+                        <rect x="3" y="3" width="54" height="104" rx="10" fill="#0b0b0b" stroke="#f5d800" stroke-width="1.5"/>
+                        <rect x="8" y="10" width="44" height="90" rx="6" fill="#f5d800" opacity=".08"/>
+                        <circle cx="30" cy="6.5" r="1.5" fill="#f5d800" opacity=".5"/>
+                    </svg>
+                </div>
                 <button class="btn-buynow">Comprar Agora</button>
             </div>
 
@@ -87,7 +107,13 @@
                 <h3 class="brand-name">Xiaomi</h3>
                 <p class="brand-tagline">Poder na palma da mão. Desempenho sem compromisso.</p>
                 <div class="brand-price">A partir de R$ 800</div>
-                <img src="./assets/img/xiaomi.png" alt="Xiaomi" class="brand-phone-img">
+                <div class="brand-phone-img phone-placeholder" role="img" aria-label="Xiaomi">
+                    <svg viewBox="0 0 60 110" aria-hidden="true">
+                        <rect x="3" y="3" width="54" height="104" rx="10" fill="#0b0b0b" stroke="#f5d800" stroke-width="1.5"/>
+                        <rect x="8" y="10" width="44" height="90" rx="6" fill="#f5d800" opacity=".08"/>
+                        <path d="M24 55h12M30 49v12" stroke="#f5d800" stroke-width="1.5" opacity=".6"/>
+                    </svg>
+                </div>
                 <button class="btn-buynow">Comprar Agora</button>
             </div>
 
@@ -156,6 +182,7 @@
         <div class="footer-logo">LOJA DO CELULAR</div>
         <p class="footer-copy">© 2026 Loja do Celular.</p>
         <ul class="footer-links">
+            <li><a href="../index.html" class="back-to-lab">← Interface.Lab</a></li>
             <li><a href="#">WhatsApp</a></li>
             <li><a href="#">Política de Privacidade</a></li>
             <li><a href="#">Termos de Serviço</a></li>

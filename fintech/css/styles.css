@@ -182,6 +182,22 @@ footer {
     color: var(--color-primary);
 }
 
+.back-to-lab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.5rem;
+    font-size: var(--font-size-caption);
+    font-weight: var(--font-weight-button);
+    color: var(--color-text-muted);
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.back-to-lab:hover {
+    color: var(--color-primary);
+    transform: translateX(-4px);
+}
+
 .newsletter h3 {
     font-size: var(--font-size-body);
     font-weight: var(--font-weight-button);

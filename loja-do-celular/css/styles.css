@@ -721,6 +721,16 @@ footer {
     color: var(--yellow);
 }
 
+.footer-links a.back-to-lab {
+    color: var(--yellow);
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-links a.back-to-lab:hover {
+    color: var(--white);
+    transform: translateX(-4px);
+}
+
 /* ── RESPONSIVO ── */
 @media (max-width: 900px) {
     .hero {
@@ -768,4 +778,36 @@ footer {
     .feature-item:last-child {
         border-bottom: none;
     }
+}
+
+/* ── PLACEHOLDERS DE IMAGEM (assets ausentes) ── */
+.phone-hero-placeholder {
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 28px;
+    background: radial-gradient(circle at 50% 30%, rgba(245, 216, 0, 0.18), rgba(17, 17, 17, 0.9) 65%);
+    border: 1px solid rgba(245, 216, 0, 0.25);
+}
+
+.phone-hero-placeholder svg {
+    width: 70%;
+    height: auto;
+}
+
+.phone-placeholder {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    background: radial-gradient(circle at 50% 35%, rgba(245, 216, 0, 0.14), rgba(17, 17, 17, 0.85) 70%);
+    border: 1px solid rgba(245, 216, 0, 0.18);
+    margin-bottom: 1.5rem;
+}
+
+.phone-placeholder svg {
+    width: 64px;
+    height: auto;
 }

@@ -10,6 +10,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/JavaScript-ES6%2B-yellow?style=flat&logo=javascript&logoColor=black" alt="JavaScript ES6+">
   <img src="https://img.shields.io/badge/UI%2FUX-Design%20Web-8A2BE2" alt="UI/UX">
   <img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-orange" alt="Status">
@@ -59,10 +60,12 @@ O laboratório reúne projetos com diferentes propostas visuais e funcionais, ca
 
 | Projeto | Conceitos principais | Acessar |
 |---|---|---|
-| **Fintech** | Layout institucional, tipografia, hierarquia visual e organização de seções. | [Abrir](./fintech/index.html) |
-| **Loja do Celular** | E-commerce, tema escuro, cursor personalizado e animações. | [Abrir](./loja-do-celular/index.html) |
-| **Consulta de CEP** | Formulários, consumo da API ViaCEP e feedback visual. | [Abrir](./consulta-de-cep/index.html) |
-| **E-Commerce** | Página de produto, grid de checkout e validação de endereço. | [Abrir](./e-commerce/index.html) |
+| **Fintech** | Landing page institucional, tipografia, hierarquia visual e organização de seções. | [Abrir](./fintech/index.html) |
+| **Loja do Celular** | E-commerce visual, tema escuro, cursor personalizado e animações de scroll. | [Abrir](./loja-do-celular/index.html) |
+| **Consulta de CEP** | Formulários, consumo da API ViaCEP e feedback de erros. | [Abrir](./consulta-de-cep/index.html) |
+| **E-Commerce** | Página de produto, checkout e preenchimento de endereço via CEP. | [Abrir](./e-commerce/index.html) |
+| **Loja de Limpeza** | Site institucional responsivo, catálogo de produtos e contato via WhatsApp. | [Abrir](./loja-de-limpeza/index.html) |
+| **Barbearia Clássica** | Landing page com serviços, galeria, cursos, menu mobile e scroll reveal. | [Abrir](./barbearia/index.html) |
 
 ---
 
@@ -116,6 +119,7 @@ As seguintes tecnologias são utilizadas no desenvolvimento dos projetos.
 
 - **HTML5** — Estruturação semântica e organização do conteúdo.
 - **CSS3** — Estilização, layouts, animações e design responsivo.
+- **Tailwind CSS** — Utilitários de estilização e prototipação rápida.
 - **JavaScript ES6+** — Lógica, manipulação do DOM e interatividade.
 - **Fetch API** — Comunicação com APIs externas e obtenção de dados.
 
@@ -165,7 +169,9 @@ Para acessar um projeto específico, abra o arquivo `index.html` correspondente 
 ```text
 Interface.Lab/
 │
+├── .gitignore
 ├── index.html
+├── README.md
 │
 ├── css/
 │   ├── global.css
@@ -204,7 +210,23 @@ Interface.Lab/
 │   │   └── script.js
 │   └── assets/
 │
-└── README.md
+├── loja-de-limpeza/
+│   ├── index.html
+│   ├── css/
+│   │   ├── global.css
+│   │   └── styles.css
+│   └── assets/
+│       └── img/
+│
+└── barbearia/
+    ├── index.html
+    ├── css/
+    │   ├── global.css
+    │   └── styles.css
+    ├── js/
+    │   └── script.js
+    └── assets/
+        └── img/
 ```
 
 > A estrutura acima representa a organização prevista para o laboratório. Os diretórios `css/`, `js/` e `assets/` podem variar conforme as necessidades e a implementação de cada projeto.
