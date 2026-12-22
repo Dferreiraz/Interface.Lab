@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
 
 <head>
   <meta charset="UTF-8">
 
   <!-- SEO Básico -->
   <title>Barbearia Clássica | Corte de Cabelo e Barba</title>
-  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="stylesheet" href="../dist/output.css" />
 
   <meta name="description"
     content="Barbearia Clássica: cortes modernos, barba, acabamento profissional e atendimento de qualidade. Agende pelo WhatsApp.">
@@ -26,100 +26,92 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="./assets/img/logo.svg">
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
 </head>
 
-<body>
+<body class="tw-page overflow-x-hidden bg-barbearia-black font-body leading-relaxed text-barbearia-text">
 
   <!-- ==================== NAVBAR ==================== -->
-  <header class="navbar" id="navbar">
-    <div class="navbar__inner">
-      <a href="#inicio" class="navbar__logo">Barbearia <span>Clássica</span></a>
-      <nav class="navbar__nav">
-        <a href="#inicio" class="active">Início</a>
-        <a href="#sobre">Sobre</a>
-        <a href="#servicos">Serviços</a>
-        <a href="#cursos">Cursos</a>
-        <a href="#galeria">Galeria</a>
-        <a href="#contato">Contato</a>
+  <header class="navbar fixed inset-x-0 top-0 z-[1000] flex h-[68px] items-center border-b border-[rgba(245,197,24,0.1)] bg-[rgba(10,10,10,0.92)] px-6 backdrop-blur-md transition-all duration-300 [&.scrolled]:bg-[rgba(10,10,10,0.98)] [&.scrolled]:shadow-[0_4px_30px_rgba(0,0,0,0.5)]" id="navbar">
+    <div class="mx-auto flex w-full max-w-[1200px] items-center gap-10">
+      <a href="#inicio" class="whitespace-nowrap font-display text-[22px] tracking-[3px] text-white">Barbearia <span class="text-barbearia">Clássica</span></a>
+      <nav class="navbar__nav flex flex-1 items-center gap-8 max-[768px]:hidden">
+        <a href="#inicio" class="active relative border-b-2 border-transparent pb-0.5 text-[11px] font-bold uppercase tracking-[2px] text-barbearia-muted transition-colors hover:border-barbearia hover:text-white [&.active]:border-barbearia [&.active]:text-barbearia">Início</a>
+        <a href="#sobre" class="relative border-b-2 border-transparent pb-0.5 text-[11px] font-bold uppercase tracking-[2px] text-barbearia-muted transition-colors hover:border-barbearia hover:text-white [&.active]:border-barbearia [&.active]:text-barbearia">Sobre</a>
+        <a href="#servicos" class="relative border-b-2 border-transparent pb-0.5 text-[11px] font-bold uppercase tracking-[2px] text-barbearia-muted transition-colors hover:border-barbearia hover:text-white [&.active]:border-barbearia [&.active]:text-barbearia">Serviços</a>
+        <a href="#cursos" class="relative border-b-2 border-transparent pb-0.5 text-[11px] font-bold uppercase tracking-[2px] text-barbearia-muted transition-colors hover:border-barbearia hover:text-white [&.active]:border-barbearia [&.active]:text-barbearia">Cursos</a>
+        <a href="#galeria" class="relative border-b-2 border-transparent pb-0.5 text-[11px] font-bold uppercase tracking-[2px] text-barbearia-muted transition-colors hover:border-barbearia hover:text-white [&.active]:border-barbearia [&.active]:text-barbearia">Galeria</a>
+        <a href="#contato" class="relative border-b-2 border-transparent pb-0.5 text-[11px] font-bold uppercase tracking-[2px] text-barbearia-muted transition-colors hover:border-barbearia hover:text-white [&.active]:border-barbearia [&.active]:text-barbearia">Contato</a>
       </nav>
-      <a href="#servicos" class="btn-primary navbar__cta">Agendar Horário</a>
-      <button class="navbar__hamburger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
-        <span></span>
-        <span></span>
-        <span></span>
+      <a href="#servicos" class="ml-auto inline-flex items-center gap-2 rounded border-2 border-barbearia bg-barbearia px-7 py-3.5 font-body text-xs font-extrabold uppercase tracking-[1.5px] text-barbearia-black transition-all duration-300 hover:-translate-y-0.5 hover:border-barbearia-light hover:bg-barbearia-light hover:shadow-[0_8px_25px_rgba(245,197,24,0.35)] max-[768px]:hidden">Agendar Horário</a>
+      <button class="navbar__hamburger z-[1001] ml-auto hidden h-11 w-11 touch-manipulation flex-col items-center justify-center gap-[5px] border-none bg-none p-2 [-webkit-tap-highlight-color:transparent] max-[768px]:flex" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="block h-0.5 w-6 bg-white transition-all duration-300"></span>
+        <span class="block h-0.5 w-6 bg-white transition-all duration-300"></span>
+        <span class="block h-0.5 w-6 bg-white transition-all duration-300"></span>
       </button>
     </div>
   </header>
 
   <!-- Mobile Menu -->
-  <nav class="mobile-menu" id="mobile-menu">
-    <a href="#inicio">Início</a>
-    <a href="#sobre">Sobre</a>
-    <a href="#servicos">Serviços</a>
-    <a href="#cursos">Cursos</a>
-    <a href="#galeria">Galeria</a>
-    <a href="#contato">Contato</a>
-    <a href="#servicos" class="btn-primary" style="text-align:center; margin-top:8px;">Agendar Horário</a>
+  <nav class="mobile-menu fixed inset-x-0 top-[68px] z-[999] hidden flex-col gap-5 border-b border-barbearia-gray2 bg-[rgba(10,10,10,0.98)] p-6 backdrop-blur-md [&.open]:flex" id="mobile-menu">
+    <a href="#inicio" class="flex min-h-[44px] items-center border-b border-barbearia-gray2 py-2 text-sm font-bold uppercase tracking-[2px] text-barbearia-muted transition-colors duration-300 hover:text-barbearia">Início</a>
+    <a href="#sobre" class="flex min-h-[44px] items-center border-b border-barbearia-gray2 py-2 text-sm font-bold uppercase tracking-[2px] text-barbearia-muted transition-colors duration-300 hover:text-barbearia">Sobre</a>
+    <a href="#servicos" class="flex min-h-[44px] items-center border-b border-barbearia-gray2 py-2 text-sm font-bold uppercase tracking-[2px] text-barbearia-muted transition-colors duration-300 hover:text-barbearia">Serviços</a>
+    <a href="#cursos" class="flex min-h-[44px] items-center border-b border-barbearia-gray2 py-2 text-sm font-bold uppercase tracking-[2px] text-barbearia-muted transition-colors duration-300 hover:text-barbearia">Cursos</a>
+    <a href="#galeria" class="flex min-h-[44px] items-center border-b border-barbearia-gray2 py-2 text-sm font-bold uppercase tracking-[2px] text-barbearia-muted transition-colors duration-300 hover:text-barbearia">Galeria</a>
+    <a href="#contato" class="flex min-h-[44px] items-center border-b border-barbearia-gray2 py-2 text-sm font-bold uppercase tracking-[2px] text-barbearia-muted transition-colors duration-300 hover:text-barbearia">Contato</a>
+    <a href="#servicos" class="mt-2 inline-flex items-center justify-center rounded border-2 border-barbearia bg-barbearia px-7 py-3.5 text-center font-body text-xs font-extrabold uppercase tracking-[1.5px] text-barbearia-black transition-all duration-300 hover:-translate-y-0.5 hover:border-barbearia-light hover:bg-barbearia-light hover:shadow-[0_8px_25px_rgba(245,197,24,0.35)]">Agendar Horário</a>
   </nav>
 
   <!-- ==================== HERO ==================== -->
-  <section class="hero" id="inicio">
-    <div class="hero__bg">
-      <div class="img-placeholder">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-          <rect x="3" y="3" width="18" height="18" rx="2" />
-          <circle cx="8.5" cy="8.5" r="1.5" />
-          <path d="M21 15l-5-5L5 21" />
-        </svg>
-        Aguardando Imagem
-      </div>
+  <section class="relative flex min-h-screen items-center overflow-hidden pt-[68px]" id="inicio">
+    <div class="absolute inset-0 z-0">
+      <img class="h-full w-full object-cover" src="./assets/img/hero-bg.svg" alt="Interior de barbearia ilustrado">
+      <div class="absolute inset-0 bg-[linear-gradient(105deg,rgba(10,10,10,0.92)_0%,rgba(10,10,10,0.75)_50%,rgba(10,10,10,0.3)_100%)]"></div>
     </div>
-    <div class="hero__content container">
-      <span class="hero__promo-tag">Promoção Quinzena</span>
-      <h1 class="hero__title">Dê um tapa no</h1>
-      <span class="hero__title-italic">seu estilo</span>
-      <p class="hero__subtitle">
+    <div class="relative z-[1] mx-auto w-full max-w-[1200px] px-6 py-20 max-[480px]:px-5 max-[480px]:py-16">
+      <span class="mb-5 inline-block animate-fade-in-down bg-barbearia-red px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-[2px] text-white">Promoção Quinzena</span>
+      <h1 class="mb-2 animate-fade-in-up font-display text-[clamp(52px,8vw,96px)] leading-[0.95] tracking-[2px] text-white [animation-delay:100ms] max-[480px]:text-[clamp(44px,13vw,64px)]">Dê um tapa no</h1>
+      <span class="block animate-fade-in-up font-heading text-[clamp(52px,8vw,96px)] italic leading-[1.05] text-barbearia [animation-delay:200ms] max-[480px]:text-[clamp(44px,13vw,64px)]">seu estilo</span>
+      <p class="my-5 mb-9 max-w-[420px] animate-fade-in-up text-sm font-normal leading-[1.7] text-[rgba(232,232,232,0.75)] [animation-delay:300ms]">
         Cortes profissionais e formação de novos barbeiros. A tradição do cuidado masculino com a energia da rua.
       </p>
-      <div class="hero__buttons">
-        <a href="#servicos" class="btn-primary">Agendar agora</a>
-        <a href="#cursos" class="btn-outline">Quero aprender a cortar</a>
+      <div class="flex flex-wrap gap-4 animate-fade-in-up [animation-delay:400ms] max-[480px]:flex-col">
+        <a href="#servicos" class="inline-flex items-center gap-2 rounded border-2 border-barbearia bg-barbearia px-7 py-3.5 font-body text-xs font-extrabold uppercase tracking-[1.5px] text-barbearia-black transition-all duration-300 hover:-translate-y-0.5 hover:border-barbearia-light hover:bg-barbearia-light hover:shadow-[0_8px_25px_rgba(245,197,24,0.35)]">Agendar agora</a>
+        <a href="#cursos" class="inline-flex items-center gap-2 rounded border-2 border-white/50 bg-transparent px-7 py-3.5 font-body text-xs font-bold uppercase tracking-[1.5px] text-white transition-all duration-300 hover:-translate-y-0.5 hover:border-white hover:bg-white/[0.08]">Quero aprender a cortar</a>
       </div>
     </div>
   </section>
 
   <!-- ==================== ABOUT ==================== -->
-  <section class="about" id="sobre">
-    <div class="container">
-      <div class="about__inner">
-        <div class="about__image reveal">
-          <div class="img-placeholder">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-              <rect x="3" y="3" width="18" height="18" rx="2" />
-              <circle cx="8.5" cy="8.5" r="1.5" />
-              <path d="M21 15l-5-5L5 21" />
-            </svg>
-            Aguardando Imagem
-          </div>
+  <section class="bg-barbearia-surface py-20 max-[768px]:py-14" id="sobre">
+    <div class="mx-auto w-full max-w-[1200px] px-6">
+      <div class="grid grid-cols-2 items-center gap-20 max-[768px]:grid-cols-1 max-[768px]:gap-10">
+        <div class="reveal relative h-[480px] overflow-hidden rounded max-[768px]:h-[280px]">
+          <img class="h-full w-full object-cover" src="./assets/img/sobre.svg" alt="Cadeira de barbeiro">
         </div>
-        <div class="about__body reveal">
-          <h2>A Barbearia Clássica é referência em <span>estilo e formação</span></h2>
-          <p>
+        <div class="reveal">
+          <h2 class="mb-5 font-display text-[clamp(28px,3.5vw,44px)] leading-[1.1] tracking-[1px] text-white">A Barbearia Clássica é referência em <span class="font-heading italic text-barbearia">estilo e formação</span></h2>
+          <p class="mb-9 text-sm leading-[1.8] text-barbearia-muted">
             Nascemos do desejo de elevar o padrão da barbearia. Aqui, cada corte é uma obra de arte e cada
             aluno é preparado para dominar o mercado com técnicas de ponta e visão empreendedora.
           </p>
-          <div class="about__features">
-            <div class="about__feature">
-              <div class="about__feature-icon">✂️</div>
-              <h4>Profissionais Experts</h4>
+          <div class="grid grid-cols-3 gap-5 max-[768px]:grid-cols-3 max-[480px]:grid-cols-1">
+            <div class="rounded border-b-[3px] border-barbearia bg-barbearia-surface2 px-3 py-5 text-center">
+              <div class="mb-2 text-2xl">✂️</div>
+              <h4 class="text-xs font-bold uppercase leading-[1.3] tracking-[1px] text-white">Profissionais Experts</h4>
             </div>
-            <div class="about__feature">
-              <div class="about__feature-icon">🏆</div>
-              <h4>Ambiente Moderno</h4>
+            <div class="rounded border-b-[3px] border-barbearia bg-barbearia-surface2 px-3 py-5 text-center">
+              <div class="mb-2 text-2xl">🏆</div>
+              <h4 class="text-xs font-bold uppercase leading-[1.3] tracking-[1px] text-white">Ambiente Moderno</h4>
             </div>
-            <div class="about__feature">
-              <div class="about__feature-icon">📚</div>
-              <h4>Ensino Prático</h4>
+            <div class="rounded border-b-[3px] border-barbearia bg-barbearia-surface2 px-3 py-5 text-center">
+              <div class="mb-2 text-2xl">📚</div>
+              <h4 class="text-xs font-bold uppercase leading-[1.3] tracking-[1px] text-white">Ensino Prático</h4>
             </div>
           </div>
         </div>
@@ -128,99 +120,83 @@
   </section>
 
   <!-- ==================== SERVICES ==================== -->
-  <section class="services" id="servicos">
-    <div class="container">
-      <div class="services__header reveal">
-        <span class="section-label">Cardápio de Serviços</span>
-        <h2 class="section-title">NOSSA <span>Especialidade</span></h2>
+  <section class="bg-barbearia-black py-20 text-center max-[768px]:py-14" id="servicos">
+    <div class="mx-auto w-full max-w-[1200px] px-6">
+      <div class="reveal mb-12">
+        <span class="mb-3 inline-block font-body text-[11px] font-bold uppercase tracking-[3px] text-barbearia">Cardápio de Serviços</span>
+        <h2 class="font-display text-[clamp(32px,5vw,52px)] leading-[1.1] tracking-[2px] text-white">NOSSA <span class="font-heading italic text-barbearia">Especialidade</span></h2>
       </div>
-      <div class="services__grid">
-        <div class="service-card">
-          <div class="service-card__icon">💈</div>
-          <div class="service-card__name">Corte masculino</div>
-          <div class="service-card__desc">Navalha, tesoura ou máquina.</div>
-          <div class="service-card__price">R$ 50,00</div>
+      <div class="grid grid-cols-5 gap-4 max-[1024px]:grid-cols-3 max-[768px]:grid-cols-2 max-[480px]:grid-cols-1">
+        <div class="service-card group relative cursor-pointer overflow-hidden rounded border border-barbearia-gray2 bg-barbearia-surface2 px-5 py-7 text-center transition-all duration-300 hover:-translate-y-1 hover:border-barbearia hover:bg-barbearia-surface3 hover:shadow-[0_12px_40px_rgba(245,197,24,0.12)] [&.active>span]:scale-x-100 [&.active]:-translate-y-1 [&.active]:border-barbearia [&.active]:bg-barbearia-gray">
+          <span class="absolute inset-x-0 bottom-0 h-[3px] origin-left scale-x-0 bg-barbearia transition-transform duration-300 group-hover:scale-x-100"></span>
+          <div class="mb-3 text-[28px]">💈</div>
+          <div class="mb-1 font-body text-[13px] font-bold tracking-[0.5px] text-white">Corte masculino</div>
+          <div class="mb-4 text-[11px] text-barbearia-muted">Navalha, tesoura ou máquina.</div>
+          <div class="font-display text-[22px] tracking-[1px] text-barbearia">R$ 50,00</div>
         </div>
-        <div class="service-card">
-          <div class="service-card__icon">🪒</div>
-          <div class="service-card__name">Barba</div>
-          <div class="service-card__desc">Barba com toda nossa técnica.</div>
-          <div class="service-card__price">R$ 35,00</div>
+        <div class="service-card group relative cursor-pointer overflow-hidden rounded border border-barbearia-gray2 bg-barbearia-surface2 px-5 py-7 text-center transition-all duration-300 hover:-translate-y-1 hover:border-barbearia hover:bg-barbearia-surface3 hover:shadow-[0_12px_40px_rgba(245,197,24,0.12)] [&.active>span]:scale-x-100 [&.active]:-translate-y-1 [&.active]:border-barbearia [&.active]:bg-barbearia-gray">
+          <span class="absolute inset-x-0 bottom-0 h-[3px] origin-left scale-x-0 bg-barbearia transition-transform duration-300 group-hover:scale-x-100"></span>
+          <div class="mb-3 text-[28px]">🪒</div>
+          <div class="mb-1 font-body text-[13px] font-bold tracking-[0.5px] text-white">Barba</div>
+          <div class="mb-4 text-[11px] text-barbearia-muted">Barba com toda nossa técnica.</div>
+          <div class="font-display text-[22px] tracking-[1px] text-barbearia">R$ 35,00</div>
         </div>
-        <div class="service-card active">
-          <div class="service-card__icon">✂️</div>
-          <div class="service-card__name">Corte + Barba</div>
-          <div class="service-card__desc">O combo completo da casa.</div>
-          <div class="service-card__price">R$ 75,00</div>
+        <div class="service-card active group relative cursor-pointer overflow-hidden rounded border border-barbearia-gray2 bg-barbearia-surface2 px-5 py-7 text-center transition-all duration-300 hover:-translate-y-1 hover:border-barbearia hover:bg-barbearia-surface3 hover:shadow-[0_12px_40px_rgba(245,197,24,0.12)] [&.active>span]:scale-x-100 [&.active]:-translate-y-1 [&.active]:border-barbearia [&.active]:bg-barbearia-gray">
+          <span class="absolute inset-x-0 bottom-0 h-[3px] origin-left scale-x-0 bg-barbearia transition-transform duration-300 group-hover:scale-x-100"></span>
+          <div class="mb-3 text-[28px]">✂️</div>
+          <div class="mb-1 font-body text-[13px] font-bold tracking-[0.5px] text-white">Corte + Barba</div>
+          <div class="mb-4 text-[11px] text-barbearia-muted">O combo completo da casa.</div>
+          <div class="font-display text-[22px] tracking-[1px] text-barbearia">R$ 75,00</div>
         </div>
-        <div class="service-card">
-          <div class="service-card__icon">👁️</div>
-          <div class="service-card__name">Sobrancelha</div>
-          <div class="service-card__desc">Design na navalha.</div>
-          <div class="service-card__price">R$ 15,00</div>
+        <div class="service-card group relative cursor-pointer overflow-hidden rounded border border-barbearia-gray2 bg-barbearia-surface2 px-5 py-7 text-center transition-all duration-300 hover:-translate-y-1 hover:border-barbearia hover:bg-barbearia-surface3 hover:shadow-[0_12px_40px_rgba(245,197,24,0.12)] [&.active>span]:scale-x-100 [&.active]:-translate-y-1 [&.active]:border-barbearia [&.active]:bg-barbearia-gray">
+          <span class="absolute inset-x-0 bottom-0 h-[3px] origin-left scale-x-0 bg-barbearia transition-transform duration-300 group-hover:scale-x-100"></span>
+          <div class="mb-3 text-[28px]">👁️</div>
+          <div class="mb-1 font-body text-[13px] font-bold tracking-[0.5px] text-white">Sobrancelha</div>
+          <div class="mb-4 text-[11px] text-barbearia-muted">Design na navalha.</div>
+          <div class="font-display text-[22px] tracking-[1px] text-barbearia">R$ 15,00</div>
         </div>
-        <div class="service-card">
-          <div class="service-card__icon">✨</div>
-          <div class="service-card__name">Acabamento</div>
-          <div class="service-card__desc">Limpeza de sombrancelha.</div>
-          <div class="service-card__price">R$ 20,00</div>
+        <div class="service-card group relative cursor-pointer overflow-hidden rounded border border-barbearia-gray2 bg-barbearia-surface2 px-5 py-7 text-center transition-all duration-300 hover:-translate-y-1 hover:border-barbearia hover:bg-barbearia-surface3 hover:shadow-[0_12px_40px_rgba(245,197,24,0.12)] [&.active>span]:scale-x-100 [&.active]:-translate-y-1 [&.active]:border-barbearia [&.active]:bg-barbearia-gray">
+          <span class="absolute inset-x-0 bottom-0 h-[3px] origin-left scale-x-0 bg-barbearia transition-transform duration-300 group-hover:scale-x-100"></span>
+          <div class="mb-3 text-[28px]">✨</div>
+          <div class="mb-1 font-body text-[13px] font-bold tracking-[0.5px] text-white">Acabamento</div>
+          <div class="mb-4 text-[11px] text-barbearia-muted">Limpeza de sombrancelha.</div>
+          <div class="font-display text-[22px] tracking-[1px] text-barbearia">R$ 20,00</div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ==================== ACADEMY ==================== -->
-  <section class="academy" id="cursos">
-    <div class="container">
-      <div class="academy__inner">
+  <section class="relative overflow-hidden bg-barbearia-surface py-20 max-[768px]:py-14" id="cursos">
+    <div class="mx-auto w-full max-w-[1200px] px-6">
+      <div class="relative z-[1] grid grid-cols-2 items-center gap-20 max-[768px]:grid-cols-1 max-[768px]:gap-10">
         <div>
-          <span class="academy__label">Academia Clássica</span>
-          <h2 class="academy__title">
+          <span class="relative mb-2 inline-block pl-10 text-[11px] font-bold uppercase tracking-[2px] text-barbearia-muted before:absolute before:left-0 before:top-1/2 before:h-px before:w-[30px] before:-translate-y-1/2 before:bg-barbearia before:content-['']">Academia Clássica</span>
+          <h2 class="mb-4 font-display text-[clamp(28px,3.5vw,42px)] leading-[1.1] tracking-[1px] text-white">
             Aprenda a ser
-            <span>barbeiro profissional!</span>
+            <span class="block font-heading italic text-barbearia">barbeiro profissional!</span>
           </h2>
-          <p class="academy__desc">
+          <p class="mb-7 text-sm leading-[1.8] text-barbearia-muted">
             Cursos práticos para quem quer começar do zero ou evoluir na profissão com quem vive o dia a dia da
             barbearia.
           </p>
-          <ul class="academy__list reveal">
-            <li>Aulas 100% práticas em modelos reais</li>
-            <li>Técnicas modernas de Fade e Tesoura</li>
-            <li>Gestão de serviços e atendimento ao cliente</li>
-            <li>Certificado reconhecido de conclusão</li>
+          <ul class="reveal mb-9 flex flex-col gap-3">
+            <li class="flex items-start gap-3 text-[13px] text-barbearia-text before:mt-px before:flex before:h-5 before:w-5 before:min-w-5 before:items-center before:justify-center before:rounded-full before:bg-barbearia before:text-[11px] before:font-black before:text-barbearia-black before:content-['✓']">Aulas 100% práticas em modelos reais</li>
+            <li class="flex items-start gap-3 text-[13px] text-barbearia-text before:mt-px before:flex before:h-5 before:w-5 before:min-w-5 before:items-center before:justify-center before:rounded-full before:bg-barbearia before:text-[11px] before:font-black before:text-barbearia-black before:content-['✓']">Técnicas modernas de Fade e Tesoura</li>
+            <li class="flex items-start gap-3 text-[13px] text-barbearia-text before:mt-px before:flex before:h-5 before:w-5 before:min-w-5 before:items-center before:justify-center before:rounded-full before:bg-barbearia before:text-[11px] before:font-black before:text-barbearia-black before:content-['✓']">Gestão de serviços e atendimento ao cliente</li>
+            <li class="flex items-start gap-3 text-[13px] text-barbearia-text before:mt-px before:flex before:h-5 before:w-5 before:min-w-5 before:items-center before:justify-center before:rounded-full before:bg-barbearia before:text-[11px] before:font-black before:text-barbearia-black before:content-['✓']">Certificado reconhecido de conclusão</li>
           </ul>
-          <a href="#contato" class="btn-primary">Quero me Inscrever</a>
+          <a href="#contato" class="inline-flex items-center gap-2 rounded border-2 border-barbearia bg-barbearia px-7 py-3.5 font-body text-xs font-extrabold uppercase tracking-[1.5px] text-barbearia-black transition-all duration-300 hover:-translate-y-0.5 hover:border-barbearia-light hover:bg-barbearia-light hover:shadow-[0_8px_25px_rgba(245,197,24,0.35)]">Quero me Inscrever</a>
         </div>
-        <div class="academy__images reveal">
-          <div class="academy__img-main">
-            <div class="img-placeholder">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-                <rect x="3" y="3" width="18" height="18" rx="2" />
-                <circle cx="8.5" cy="8.5" r="1.5" />
-                <path d="M21 15l-5-5L5 21" />
-              </svg>
-              Aguardando Imagem
-            </div>
+        <div class="reveal grid h-[420px] grid-cols-2 grid-rows-2 gap-3 max-[768px]:h-[280px] max-[480px]:h-[220px]">
+          <div class="row-span-2 overflow-hidden rounded">
+            <img class="h-full w-full object-cover" src="./assets/img/curso-main.svg" alt="Tesoura e pente de barbeiro">
           </div>
-          <div class="academy__img-sm">
-            <div class="img-placeholder">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-                <rect x="3" y="3" width="18" height="18" rx="2" />
-                <circle cx="8.5" cy="8.5" r="1.5" />
-                <path d="M21 15l-5-5L5 21" />
-              </svg>
-              Aguardando Imagem
-            </div>
+          <div class="overflow-hidden rounded">
+            <img class="h-full w-full object-cover" src="./assets/img/curso-1.svg" alt="Navalha de barbeiro">
           </div>
-          <div class="academy__img-sm">
-            <div class="img-placeholder">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-                <rect x="3" y="3" width="18" height="18" rx="2" />
-                <circle cx="8.5" cy="8.5" r="1.5" />
-                <path d="M21 15l-5-5L5 21" />
-              </svg>
-              Aguardando Imagem
-            </div>
+          <div class="overflow-hidden rounded">
+            <img class="h-full w-full object-cover" src="./assets/img/curso-2.svg" alt="Máquina de cortar cabelo">
           </div>
         </div>
       </div>
@@ -228,139 +204,103 @@
   </section>
 
   <!-- ==================== GALLERY ==================== -->
-  <section class="gallery" id="galeria">
-    <div class="container">
-      <div class="gallery__header reveal">
-        <span class="section-label">Nosso Trabalho</span>
-        <h2 class="section-title">Galeria <span>Exclusiva</span></h2>
+  <section class="bg-barbearia-black py-20 text-center max-[768px]:py-14" id="galeria">
+    <div class="mx-auto w-full max-w-[1200px] px-6">
+      <div class="reveal mb-10">
+        <span class="mb-3 inline-block font-body text-[11px] font-bold uppercase tracking-[3px] text-barbearia">Nosso Trabalho</span>
+        <h2 class="font-display text-[clamp(32px,5vw,52px)] leading-[1.1] tracking-[2px] text-white">Galeria <span class="font-heading italic text-barbearia">Exclusiva</span></h2>
       </div>
-      <div class="gallery__grid">
-        <div class="gallery__item">
-          <div class="img-placeholder" style="height:100%">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-              <rect x="3" y="3" width="18" height="18" rx="2" />
-              <circle cx="8.5" cy="8.5" r="1.5" />
-              <path d="M21 15l-5-5L5 21" />
-            </svg>
-            Aguardando Imagem
-          </div>
+      <div class="grid grid-cols-3 grid-rows-[repeat(2,240px)] gap-3 max-[768px]:grid-cols-2 max-[768px]:grid-rows-auto max-[480px]:grid-cols-1">
+        <div class="gallery__item group relative cursor-pointer overflow-hidden rounded [&:first-child]:row-span-2 max-[768px]:[&:first-child]:row-span-1">
+          <img class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.04]" src="./assets/img/galeria-1.svg" alt="Corte pompadour">
+          <div class="absolute inset-0 bg-[linear-gradient(135deg,rgba(245,197,24,0.15),transparent)] opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
         </div>
-        <div class="gallery__item">
-          <div class="img-placeholder" style="height:100%">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-              <rect x="3" y="3" width="18" height="18" rx="2" />
-              <circle cx="8.5" cy="8.5" r="1.5" />
-              <path d="M21 15l-5-5L5 21" />
-            </svg>
-            Aguardando Imagem
-          </div>
+        <div class="gallery__item group relative cursor-pointer overflow-hidden rounded">
+          <img class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.04]" src="./assets/img/galeria-2.svg" alt="Corte fade">
+          <div class="absolute inset-0 bg-[linear-gradient(135deg,rgba(245,197,24,0.15),transparent)] opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
         </div>
-        <div class="gallery__item">
-          <div class="img-placeholder" style="height:100%">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-              <rect x="3" y="3" width="18" height="18" rx="2" />
-              <circle cx="8.5" cy="8.5" r="1.5" />
-              <path d="M21 15l-5-5L5 21" />
-            </svg>
-            Aguardando Imagem
-          </div>
+        <div class="gallery__item group relative cursor-pointer overflow-hidden rounded">
+          <img class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.04]" src="./assets/img/galeria-3.svg" alt="Barba desenhada">
+          <div class="absolute inset-0 bg-[linear-gradient(135deg,rgba(245,197,24,0.15),transparent)] opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
         </div>
-        <div class="gallery__item">
-          <div class="img-placeholder" style="height:100%">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-              <rect x="3" y="3" width="18" height="18" rx="2" />
-              <circle cx="8.5" cy="8.5" r="1.5" />
-              <path d="M21 15l-5-5L5 21" />
-            </svg>
-            Aguardando Imagem
-          </div>
+        <div class="gallery__item group relative cursor-pointer overflow-hidden rounded">
+          <img class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.04]" src="./assets/img/galeria-4.svg" alt="Corte undercut">
+          <div class="absolute inset-0 bg-[linear-gradient(135deg,rgba(245,197,24,0.15),transparent)] opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
         </div>
-        <div class="gallery__item">
-          <div class="img-placeholder" style="height:100%">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-              <rect x="3" y="3" width="18" height="18" rx="2" />
-              <circle cx="8.5" cy="8.5" r="1.5" />
-              <path d="M21 15l-5-5L5 21" />
-            </svg>
-            Aguardando Imagem
-          </div>
+        <div class="gallery__item group relative cursor-pointer overflow-hidden rounded">
+          <img class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.04]" src="./assets/img/galeria-5.svg" alt="Corte com máquina">
+          <div class="absolute inset-0 bg-[linear-gradient(135deg,rgba(245,197,24,0.15),transparent)] opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ==================== LOCATION ==================== -->
-  <section class="location" id="contato">
-    <div class="container">
-      <div class="location__inner">
+  <section class="bg-barbearia-black py-20 max-[768px]:py-14" id="contato">
+    <div class="mx-auto w-full max-w-[1200px] px-6">
+      <div class="grid grid-cols-[1fr_1.4fr] items-start gap-20 max-[768px]:grid-cols-1 max-[768px]:gap-10">
         <div class="reveal">
-          <h2>Atendimento &amp; Horários</h2>
-          <div class="location__info">
-            <div class="location__item">
-              <div class="location__item-icon">🕐</div>
-              <div class="location__item-text">
-                <h4>Horário de Funcionamento</h4>
-                <p>Segunda a Sábado: 09:00 às 20:00</p>
+          <h2 class="mb-8 font-display text-[clamp(28px,3.5vw,42px)] tracking-[1px] text-white">Atendimento &amp; Horários</h2>
+          <div class="mb-8 flex flex-col gap-5">
+            <div class="flex items-start gap-4">
+              <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded border border-barbearia bg-barbearia-surface2 text-lg">🕐</div>
+              <div class="text-left">
+                <h4 class="mb-0.5 text-[13px] font-bold text-white">Horário de Funcionamento</h4>
+                <p class="text-[13px] leading-normal text-barbearia-muted">Segunda a Sábado: 09:00 às 20:00</p>
               </div>
             </div>
-            <div class="location__item">
-              <div class="location__item-icon">💬</div>
-              <div class="location__item-text">
-                <h4>Agendamento</h4>
-                <p>Atendimento por ordem de chegada ou agendamento prévio.</p>
+            <div class="flex items-start gap-4">
+              <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded border border-barbearia bg-barbearia-surface2 text-lg">💬</div>
+              <div class="text-left">
+                <h4 class="mb-0.5 text-[13px] font-bold text-white">Agendamento</h4>
+                <p class="text-[13px] leading-normal text-barbearia-muted">Atendimento por ordem de chegada ou agendamento prévio.</p>
               </div>
             </div>
           </div>
-          <div class="location__buttons">
-            <a href="https://wa.me/5500000000000" target="_blank" class="btn-whatsapp">
+          <div class="flex flex-col gap-3">
+            <a href="https://wa.me/5500000000000" target="_blank" rel="noopener" class="inline-flex cursor-pointer items-center justify-center gap-2.5 rounded border-2 border-[#25D366] bg-[#25D366] px-7 py-3.5 text-xs font-bold uppercase tracking-[1.5px] text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#1ebe5d] hover:shadow-[0_8px_20px_rgba(37,211,102,0.3)]">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
                 <path
                   d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
               </svg>
               Falar no WhatsApp
             </a>
-            <a href="#servicos" class="btn-maps">
+            <a href="#servicos" class="inline-flex cursor-pointer items-center justify-center gap-2.5 rounded border-2 border-barbearia-gray2 bg-transparent px-7 py-3.5 text-xs font-bold uppercase tracking-[1.5px] text-barbearia-text transition-all duration-300 hover:-translate-y-0.5 hover:border-barbearia-muted hover:text-white">
               ✂️ Ver serviços
             </a>
           </div>
         </div>
-        <div class="location__map reveal">
-          <div class="img-placeholder">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-              <circle cx="12" cy="12" r="9" />
-              <path d="M12 7v5l3 2" />
-            </svg>
-            Atendimento presencial
-          </div>
+        <div class="reveal h-[380px] overflow-hidden rounded border border-barbearia-gray2">
+          <img class="h-full w-full object-cover" src="./assets/img/mapa.svg" alt="Mapa de localização da barbearia">
         </div>
       </div>
     </div>
   </section>
 
   <!-- ==================== FOOTER ==================== -->
-  <footer class="footer">
-    <div class="footer__top">
-      <div class="container">
-        <div class="footer__inner">
+  <footer class="border-t border-barbearia-gray2 bg-barbearia-surface">
+    <div class="py-12">
+      <div class="mx-auto w-full max-w-[1200px] px-6">
+        <div class="grid grid-cols-[1.5fr_1fr_1fr_1fr] gap-12 max-[1024px]:grid-cols-2 max-[768px]:grid-cols-1 max-[768px]:gap-8">
           <div>
-            <div class="footer__brand-logo">Barbearia <span>Clássica</span></div>
-            <p class="footer__brand-desc">
+            <div class="mb-3 font-display text-2xl tracking-[3px] text-white">Barbearia <span class="text-barbearia">Clássica</span></div>
+            <p class="mb-5 text-[13px] leading-[1.7] text-barbearia-muted">
               Onde a navalha encontra a arte e a barbearia se torna uma escola profissional.
             </p>
-            <div class="footer__social">
-              <a href="#" aria-label="Instagram">
+            <div class="flex gap-2.5">
+              <a href="javascript:void(0)" aria-label="Instagram" class="flex h-9 w-9 items-center justify-center rounded border border-barbearia-gray2 bg-barbearia-surface2 text-base transition-all duration-300 hover:-translate-y-0.5 hover:border-barbearia hover:bg-barbearia">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                   <path
                     d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
                 </svg>
               </a>
-              <a href="#" aria-label="Facebook">
+              <a href="javascript:void(0)" aria-label="Facebook" class="flex h-9 w-9 items-center justify-center rounded border border-barbearia-gray2 bg-barbearia-surface2 text-base transition-all duration-300 hover:-translate-y-0.5 hover:border-barbearia hover:bg-barbearia">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                   <path
                     d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
                 </svg>
               </a>
-              <a href="#" aria-label="TikTok">
+              <a href="javascript:void(0)" aria-label="TikTok" class="flex h-9 w-9 items-center justify-center rounded border border-barbearia-gray2 bg-barbearia-surface2 text-base transition-all duration-300 hover:-translate-y-0.5 hover:border-barbearia hover:bg-barbearia">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                   <path
                     d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
@@ -369,43 +309,43 @@
             </div>
           </div>
           <div class="footer__col">
-            <h4>Barbearia</h4>
-            <ul>
-              <li><a href="#sobre">Sobre nós</a></li>
-              <li><a href="#servicos">Serviços</a></li>
-              <li><a href="#galeria">Galeria</a></li>
-              <li><a href="#contato">Contato</a></li>
+            <h4 class="mb-4 text-[11px] font-bold uppercase tracking-[2px] text-white">Barbearia</h4>
+            <ul class="flex flex-col gap-2.5">
+              <li><a href="#sobre" class="text-[13px] text-barbearia-muted transition-all duration-300 hover:pl-1.5 hover:text-barbearia">Sobre nós</a></li>
+              <li><a href="#servicos" class="text-[13px] text-barbearia-muted transition-all duration-300 hover:pl-1.5 hover:text-barbearia">Serviços</a></li>
+              <li><a href="#galeria" class="text-[13px] text-barbearia-muted transition-all duration-300 hover:pl-1.5 hover:text-barbearia">Galeria</a></li>
+              <li><a href="#contato" class="text-[13px] text-barbearia-muted transition-all duration-300 hover:pl-1.5 hover:text-barbearia">Contato</a></li>
             </ul>
           </div>
           <div class="footer__col">
-            <h4>Formação</h4>
-            <ul>
-              <li><a href="#cursos">Cursos</a></li>
-              <li><a href="#cursos">Certificações</a></li>
-              <li><a href="#cursos">Turmas</a></li>
-              <li><a href="#cursos">Inscrição</a></li>
+            <h4 class="mb-4 text-[11px] font-bold uppercase tracking-[2px] text-white">Formação</h4>
+            <ul class="flex flex-col gap-2.5">
+              <li><a href="#cursos" class="text-[13px] text-barbearia-muted transition-all duration-300 hover:pl-1.5 hover:text-barbearia">Cursos</a></li>
+              <li><a href="#cursos" class="text-[13px] text-barbearia-muted transition-all duration-300 hover:pl-1.5 hover:text-barbearia">Certificações</a></li>
+              <li><a href="#cursos" class="text-[13px] text-barbearia-muted transition-all duration-300 hover:pl-1.5 hover:text-barbearia">Turmas</a></li>
+              <li><a href="#cursos" class="text-[13px] text-barbearia-muted transition-all duration-300 hover:pl-1.5 hover:text-barbearia">Inscrição</a></li>
             </ul>
           </div>
           <div class="footer__col">
-            <h4>FAQ</h4>
-            <ul>
-              <li><a href="#">Como agendar?</a></li>
-              <li><a href="#">Política de cancelamento</a></li>
-              <li><a href="#">Dúvidas frequentes</a></li>
+            <h4 class="mb-4 text-[11px] font-bold uppercase tracking-[2px] text-white">FAQ</h4>
+            <ul class="flex flex-col gap-2.5">
+              <li><a href="javascript:void(0)" class="text-[13px] text-barbearia-muted transition-all duration-300 hover:pl-1.5 hover:text-barbearia">Como agendar?</a></li>
+              <li><a href="javascript:void(0)" class="text-[13px] text-barbearia-muted transition-all duration-300 hover:pl-1.5 hover:text-barbearia">Política de cancelamento</a></li>
+              <li><a href="javascript:void(0)" class="text-[13px] text-barbearia-muted transition-all duration-300 hover:pl-1.5 hover:text-barbearia">Dúvidas frequentes</a></li>
             </ul>
           </div>
         </div>
       </div>
     </div>
-    <div class="footer__bottom">
-      <div class="container">
-        <div class="footer__bottom-inner">
-          <p class="footer__copy">© 2026 Barbearia Clássica. Todos os direitos reservados.</p>
-          <a href="../index.html" class="back-to-lab">← Voltar ao Interface.Lab</a>
-          <div class="footer__legal">
-            <a href="#">Termos de Uso</a>
-            <a href="#">Privacidade</a>
-            <a href="#">FAQ</a>
+    <div class="border-t border-barbearia-gray2 py-5">
+      <div class="mx-auto w-full max-w-[1200px] px-6">
+        <div class="flex items-center justify-between gap-4 max-[768px]:flex-col max-[768px]:gap-2.5 max-[768px]:text-center">
+          <p class="text-xs text-barbearia-muted">© 2026 Barbearia Clássica. Todos os direitos reservados.</p>
+          <a href="../index.html" class="inline-flex min-h-[44px] items-center gap-1.5 text-xs font-semibold text-barbearia transition-all duration-300 hover:-translate-x-1 hover:text-barbearia-light">← Voltar ao Interface.Lab</a>
+          <div class="flex gap-5">
+            <a href="javascript:void(0)" class="text-xs text-barbearia-muted hover:text-barbearia">Termos de Uso</a>
+            <a href="javascript:void(0)" class="text-xs text-barbearia-muted hover:text-barbearia">Privacidade</a>
+            <a href="javascript:void(0)" class="text-xs text-barbearia-muted hover:text-barbearia">FAQ</a>
           </div>
         </div>
       </div>

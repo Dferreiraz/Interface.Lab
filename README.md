@@ -69,6 +69,24 @@ O laboratório reúne projetos com diferentes propostas visuais e funcionais, ca
 
 ---
 
+## 📸 Demonstração
+
+> 🔗 **Deploy:** https://dferreiraz.github.io/Interface.Lab/
+
+| Projeto | Desktop (1440×900) | Mobile (390×844) |
+|---|---|---|
+| **Interface.Lab (hub)** | <img src="docs/screenshots/hub.png" width="360" alt="Hub Interface.Lab no desktop"> | <img src="docs/screenshots/mobile/hub.png" width="150" alt="Hub Interface.Lab no mobile"> |
+| **Fintech** | <img src="docs/screenshots/fintech.png" width="360" alt="Fintech no desktop"> | <img src="docs/screenshots/mobile/fintech.png" width="150" alt="Fintech no mobile"> |
+| **Loja do Celular** | <img src="docs/screenshots/loja-celular.png" width="360" alt="Loja do Celular no desktop"> | <img src="docs/screenshots/mobile/loja-celular.png" width="150" alt="Loja do Celular no mobile"> |
+| **Consulta de CEP** | <img src="docs/screenshots/consulta-cep.png" width="360" alt="Consulta de CEP no desktop"> | <img src="docs/screenshots/mobile/consulta-cep.png" width="150" alt="Consulta de CEP no mobile"> |
+| **E-Commerce** | <img src="docs/screenshots/ecommerce.png" width="360" alt="E-Commerce no desktop"> | <img src="docs/screenshots/mobile/ecommerce.png" width="150" alt="E-Commerce no mobile"> |
+| **Loja de Limpeza** | <img src="docs/screenshots/loja-limpeza.png" width="360" alt="Loja de Limpeza no desktop"> | <img src="docs/screenshots/mobile/loja-limpeza.png" width="150" alt="Loja de Limpeza no mobile"> |
+| **Barbearia Clássica** | <img src="docs/screenshots/barbearia.png" width="360" alt="Barbearia no desktop"> | <img src="docs/screenshots/mobile/barbearia.png" width="150" alt="Barbearia no mobile"> |
+
+> Capturas desktop em 1440×900 e mobile em 390×844 (em moldura de telefone). Geradas com Chrome headless via DevTools Protocol.
+
+---
+
 ## 🧠 Conceitos praticados
 
 Ao longo dos projetos, o laboratório aborda conceitos importantes para a construção de interfaces web.
@@ -118,49 +136,53 @@ As seguintes tecnologias são utilizadas no desenvolvimento dos projetos.
 ### Front-End
 
 - **HTML5** — Estruturação semântica e organização do conteúdo.
-- **CSS3** — Estilização, layouts, animações e design responsivo.
-- **Tailwind CSS** — Utilitários de estilização e prototipação rápida.
-- **JavaScript ES6+** — Lógica, manipulação do DOM e interatividade.
+- **Tailwind CSS (via CLI)** — Estilização por utilitários, design tokens e responsividade.
+- **JavaScript Vanilla (ES6+)** — Lógica, manipulação do DOM e interatividade.
 - **Fetch API** — Comunicação com APIs externas e obtenção de dados.
 
 ### Ferramentas
 
+- **Node.js / npm** — Execução do Tailwind CLI e gerenciamento de dependências.
+- **Tailwind CSS CLI** — Compilação do CSS utilitário (`src/input.css` → `dist/output.css`).
 - **Visual Studio Code** — Ambiente de desenvolvimento.
-- **Live Server** — Execução local das páginas durante o desenvolvimento.
 - **Git** — Controle de versão.
 - **GitHub** — Hospedagem do código e acompanhamento da evolução do projeto.
 
 ---
 
-## 🚀 Como executar o projeto
+## 🚀 Como rodar
 
 ### 1. Clone o repositório
 
 ```bash
 git clone https://github.com/Dferreiraz/Interface.Lab.git
-```
-
-### 2. Entre na pasta do projeto
-
-```bash
 cd Interface.Lab
 ```
 
-### 3. Abra o projeto no Visual Studio Code
+### 2. Instale as dependências
 
 ```bash
-code .
+npm install
 ```
 
-### 4. Execute no navegador
+### 3. Compile o Tailwind
 
-Abra o arquivo `index.html` localizado na raiz do projeto para acessar o menu principal.
+```bash
+# durante o desenvolvimento (recompila ao salvar)
+npm run watch:css
 
-Você também pode utilizar a extensão **Live Server** no VS Code para executar a página localmente e facilitar os testes durante o desenvolvimento.
+# ou apenas uma vez, minificado
+npm run build:css
+```
 
-Para acessar um projeto específico, abra o arquivo `index.html` correspondente à sua pasta.
+O CLI gera `dist/output.css` a partir de `src/input.css` (o `dist/` não é versionado).
 
-> **Observação:** projetos que utilizam APIs externas podem depender de uma conexão com a internet. A utilização do Live Server também é recomendada para evitar limitações relacionadas à execução direta de arquivos locais no navegador.
+### 4. Abra no navegador
+
+Abra o `index.html` da raiz para acessar o hub, ou o `index.html` de cada projeto.
+Também é possível usar a extensão **Live Server** do VS Code.
+
+> **Observação:** o CSS precisa estar compilado (`dist/output.css`) para as páginas renderizarem corretamente. Projetos que usam APIs externas (ViaCEP) dependem de conexão com a internet.
 
 ---
 
@@ -170,63 +192,50 @@ Para acessar um projeto específico, abra o arquivo `index.html` correspondente 
 Interface.Lab/
 │
 ├── .gitignore
-├── index.html
+├── LICENSE
 ├── README.md
+├── index.html
+├── package.json
+├── tailwind.config.js
 │
-├── css/
-│   ├── global.css
-│   └── styles.css
+├── src/
+│   └── input.css          # entry do Tailwind (@tailwind base/components/utilities)
+│
+├── dist/                  # gerado pelo CLI (não versionado)
+│   └── output.css
+│
+├── docs/
+│   └── screenshots/       # capturas desktop e mobile
 │
 ├── fintech/
 │   ├── index.html
-│   ├── css/
-│   │   ├── global.css
-│   │   └── styles.css
+│   ├── js/script.js
 │   └── assets/
 │
 ├── loja-do-celular/
 │   ├── index.html
-│   ├── css/
-│   │   ├── global.css
-│   │   └── styles.css
-│   ├── js/
-│   │   └── script.js
+│   ├── js/script.js
 │   └── assets/
 │
 ├── consulta-de-cep/
 │   ├── index.html
-│   ├── css/
-│   │   ├── global.css
-│   │   └── styles.css
-│   └── js/
-│       └── script.js
+│   ├── js/script.js
+│   └── assets/
 │
 ├── e-commerce/
 │   ├── index.html
-│   ├── css/
-│   │   ├── global.css
-│   │   └── styles.css
-│   ├── js/
-│   │   └── script.js
+│   ├── js/script.js
 │   └── assets/
 │
 ├── loja-de-limpeza/
 │   ├── index.html
-│   ├── css/
-│   │   ├── global.css
-│   │   └── styles.css
+│   ├── js/script.js
 │   └── assets/
-│       └── img/
 │
 └── barbearia/
     ├── index.html
-    ├── css/
-    │   ├── global.css
-    │   └── styles.css
-    ├── js/
-    │   └── script.js
+    ├── js/script.js
     └── assets/
-        └── img/
 ```
 
 > A estrutura acima representa a organização prevista para o laboratório. Os diretórios `css/`, `js/` e `assets/` podem variar conforme as necessidades e a implementação de cada projeto.

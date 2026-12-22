@@ -60,11 +60,10 @@ A aplicação reúne recursos para tornar a consulta de endereços simples e int
 | Funcionalidade | Descrição |
 |---|---|
 | **Consulta de CEP** | Busca informações de endereço por meio da API ViaCEP. |
-| **Busca automática** | Realiza a consulta ao sair do campo CEP, utilizando o evento `blur`. |
 | **Formatação automática** | Aplica uma máscara ao CEP durante a digitação, no formato `00000-000`. |
 | **Preenchimento automático** | Atualiza os campos de logradouro, bairro e estado com os dados retornados. |
 | **Validação de entrada** | Verifica se o CEP possui oito dígitos antes de realizar a requisição. |
-| **Feedback visual** | Apresenta estados de carregamento, sucesso e erro. |
+| **Feedback visual** | Apresenta estados de sucesso e erro. |
 | **Tratamento de erros** | Informa quando o CEP não é encontrado ou ocorre uma falha na consulta. |
 | **Interface responsiva** | Adapta o layout a diferentes tamanhos de tela. |
 
@@ -78,7 +77,7 @@ Durante o desenvolvimento, são aplicados conceitos fundamentais do JavaScript e
 
 - Seleção e atualização de elementos HTML.
 - Manipulação de valores de campos de formulário.
-- Gerenciamento de eventos, como `input`, `blur` e `submit`.
+- Gerenciamento de eventos, como `input` e `submit`.
 - Funções e organização da lógica da aplicação.
 - Formatação e validação de dados.
 
@@ -105,7 +104,7 @@ Durante o desenvolvimento, são aplicados conceitos fundamentais do JavaScript e
 - Utilização de variáveis CSS.
 - Gradientes e efeitos de glassmorphism.
 - Organização visual dos campos e informações.
-- Estados visuais de carregamento, sucesso e erro.
+- Estados visuais de sucesso e erro.
 
 ---
 

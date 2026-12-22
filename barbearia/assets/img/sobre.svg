@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração de cadeira de barbeiro">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#2a2410"/>
+      <stop offset="100%" stop-color="#101010"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5C518"/>
+      <stop offset="100%" stop-color="#9a7a06"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="430" r="300" fill="none" stroke="#F5C518" stroke-opacity=".1" stroke-width="2"/>
+  <g stroke="#F5C518" stroke-opacity=".06">
+    <path d="M0 200h800M0 400h800M0 600h800M0 800h800"/>
+  </g>
+
+  <!-- lustre -->
+  <g stroke="#F5C518" stroke-opacity=".5" fill="none">
+    <path d="M400 0v90"/>
+    <path d="M340 130h120l-22 34h-76z"/>
+    <circle cx="400" cy="176" r="12" fill="#F5C518" fill-opacity=".5" stroke="none"/>
+  </g>
+
+  <!-- cadeira -->
+  <g transform="translate(150 300)">
+    <!-- encosto -->
+    <rect x="140" y="0" width="220" height="270" rx="34" fill="#1b1b1b" stroke="url(#gold)" stroke-width="4"/>
+    <rect x="166" y="28" width="168" height="214" rx="22" fill="none" stroke="#F5C518" stroke-opacity=".25" stroke-width="2"/>
+    <path d="M200 70h100M200 100h100M200 130h100" stroke="#F5C518" stroke-opacity=".18" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- braços -->
+    <rect x="92" y="170" width="40" height="140" rx="16" fill="#1b1b1b" stroke="url(#gold)" stroke-width="4"/>
+    <rect x="368" y="170" width="40" height="140" rx="16" fill="#1b1b1b" stroke="url(#gold)" stroke-width="4"/>
+    <rect x="104" y="160" width="126" height="22" rx="11" fill="#1b1b1b" stroke="url(#gold)" stroke-width="3"/>
+    <rect x="270" y="160" width="126" height="22" rx="11" fill="#1b1b1b" stroke="url(#gold)" stroke-width="3"/>
+
+    <!-- assento -->
+    <rect x="110" y="262" width="280" height="54" rx="18" fill="#222" stroke="url(#gold)" stroke-width="4"/>
+    <rect x="130" y="316" width="240" height="40" rx="12" fill="#171717" stroke="#F5C518" stroke-opacity=".35" stroke-width="2"/>
+
+    <!-- coluna -->
+    <rect x="232" y="356" width="36" height="150" fill="#171717" stroke="#F5C518" stroke-opacity=".5" stroke-width="3"/>
+    <rect x="204" y="500" width="92" height="18" rx="9" fill="#222" stroke="#F5C518" stroke-opacity=".5" stroke-width="2"/>
+
+    <!-- base -->
+    <path d="M250 516 L160 600 M250 516 L340 600 M250 516 L250 610" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+    <ellipse cx="250" cy="628" rx="170" ry="24" fill="#0a0a0a" stroke="#F5C518" stroke-opacity=".25" stroke-width="2"/>
+
+    <!-- apoio de pés -->
+    <path d="M150 380h200" stroke="#F5C518" stroke-opacity=".4" stroke-width="5" stroke-linecap="round"/>
+    <path d="M170 380v40M330 380v40" stroke="#F5C518" stroke-opacity=".4" stroke-width="5"/>
+  </g>
+
+  <!-- tesouras decorativas -->
+  <g transform="translate(560 700) rotate(-20)" fill="none" stroke="#F5C518" stroke-opacity=".55" stroke-width="4" stroke-linecap="round">
+    <circle cx="0" cy="0" r="16"/>
+    <circle cx="0" cy="56" r="16"/>
+    <path d="M14 10 L120 40M14 46 L120 16"/>
+  </g>
+  <g transform="translate(120 690) rotate(18)" fill="none" stroke="#F5C518" stroke-opacity=".35" stroke-width="3" stroke-linecap="round">
+    <path d="M0 0 L70 20M0 40 L70 20"/>
+  </g>
+</svg>

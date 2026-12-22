@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Retrato de corte fade">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="75%"><stop offset="0%" stop-color="#25200f"/><stop offset="100%" stop-color="#0d0d0d"/></radialGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3a332a"/><stop offset="100%" stop-color="#221f1a"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5C518"/><stop offset="100%" stop-color="#F5C518" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="280" r="220" fill="#151515" stroke="#F5C518" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M90 600 C110 470 200 430 300 430 C400 430 490 470 510 600 Z" fill="#1b1b1b" stroke="#F5C518" stroke-opacity=".25" stroke-width="2"/>
+  <rect x="258" y="360" width="84" height="100" rx="32" fill="#2a251f"/>
+  <ellipse cx="300" cy="285" rx="104" ry="124" fill="url(#skin)"/>
+  <ellipse cx="198" cy="295" rx="17" ry="28" fill="#2a251f"/>
+  <path d="M198 236 C200 156 250 118 306 122 C366 126 404 168 404 240 C390 208 360 190 328 190 L272 190 C240 190 212 208 198 236 Z" fill="url(#fade)"/>
+  <path d="M198 236 C198 262 202 280 208 296 M404 240 C404 264 400 282 394 298" stroke="#F5C518" stroke-opacity=".35" stroke-width="2" fill="none"/>
+  <path d="M206 330 h188" stroke="#F5C518" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M250 300 q14 10 28 0M322 300 q14 10 28 0" stroke="#0d0d0d" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M286 350 q14 8 28 0" stroke="#0d0d0d" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M214 262 q86 -34 172 0" fill="none" stroke="#0d0d0d" stroke-opacity=".4" stroke-width="3"/>
+  <g transform="translate(120 470)" fill="none" stroke="#F5C518" stroke-opacity=".55" stroke-width="3" stroke-linecap="round">
+    <circle cx="0" cy="0" r="12"/><circle cx="0" cy="42" r="12"/><path d="M10 8 L90 30M10 34 L90 12"/>
+  </g>
+</svg>

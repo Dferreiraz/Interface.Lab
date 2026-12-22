@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapa estilizado da localização da loja">
+  <rect width="800" height="600" fill="#eef5ff"/>
+  <g stroke="#c7d9f2" stroke-width="14">
+    <path d="M0 180h800M0 420h800M220 0v600M560 0v600"/>
+  </g>
+  <g stroke="#dbe8fb" stroke-width="4">
+    <path d="M0 300h800M110 0v600M390 0v600M690 0v600M0 90h800M0 510h800"/>
+  </g>
+  <g fill="#dce9fa">
+    <rect x="20" y="200" width="170" height="80" rx="6"/>
+    <rect x="250" y="200" width="120" height="80" rx="6"/>
+    <rect x="590" y="200" width="90" height="80" rx="6"/>
+    <rect x="250" y="450" width="290" height="40" rx="6"/>
+  </g>
+  <g fill="#bcd4f2">
+    <rect x="30" y="450" width="150" height="40" rx="6"/>
+    <rect x="600" y="450" width="170" height="40" rx="6"/>
+  </g>
+  <g transform="translate(400 300)">
+    <circle cx="0" cy="0" r="90" fill="#0066FF" fill-opacity=".08"/>
+    <circle cx="0" cy="0" r="52" fill="#0066FF" fill-opacity=".14"/>
+    <path d="M0 -54 C-24 -54 -43 -35 -43 -11 C-43 22 0 62 0 62 C0 62 43 22 43 -11 C43 -35 24 -54 0 -54 Z" fill="#0066FF"/>
+    <circle cx="0" cy="-11" r="15" fill="#fff"/>
+  </g>
+  <text x="400" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#0047b3">LOJA DE LIMPEZA</text>
+  <text x="400" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#5b7aa6">Av. Exemplo, 1000 - Centro</text>
+</svg>

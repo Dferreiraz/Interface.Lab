@@ -1,68 +1,69 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Loja do Celular – Os Melhores Smartphones</title>
     <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg">
-
-    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="../dist/output.css">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;700;800&family=Barlow:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 </head>
-<body>
+<body class="noise-overlay tw-page relative min-h-screen cursor-none overflow-x-hidden bg-[#080808] font-['Barlow',sans-serif] text-base leading-relaxed text-white antialiased [@media(hover:none)_and_(pointer:coarse)]:cursor-auto">
 
     <!-- Cursor customizado -->
-    <div class="cursor" id="cursor"></div>
-    <div class="cursor-ring" id="cursor-ring"></div>
+    <div class="pointer-events-none fixed z-[9999] h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-loja-celular mix-blend-difference transition-[width,height,background] duration-200 [@media(hover:none)_and_(pointer:coarse)]:hidden" id="cursor"></div>
+    <div class="pointer-events-none fixed z-[9998] h-9 w-9 -translate-x-1/2 -translate-y-1/2 rounded-full border-[1.5px] border-[rgba(245,216,0,0.5)] mix-blend-difference transition-all duration-100 [@media(hover:none)_and_(pointer:coarse)]:hidden" id="cursor-ring"></div>
 
     <!-- NAV -->
-    <nav>
-        <div class="nav-logo">LOJA DO CELULAR</div>
-        <ul class="nav-links" id="nav-links">
-            <li><a href="#" class="active">Início</a></li>
-            <li><a href="#brands">Produtos</a></li>
-            <li><a href="#promos">Promoções</a></li>
-            <li><a href="#cta">Contato</a></li>
-            <li class="nav-cta-item"><a href="https://wa.me/5511999999999" target="_blank">WhatsApp</a></li>
+    <nav class="fixed inset-x-0 top-0 z-[500] flex h-[60px] items-center justify-between border-b border-[rgba(245,216,0,0.15)] bg-[rgba(8,8,8,0.9)] px-[5%] backdrop-blur-[16px] max-[900px]:h-[60px] max-[900px]:min-h-[60px] max-[900px]:flex-nowrap max-[900px]:gap-4 max-[900px]:px-[5%]">
+        <div class="font-['Bebas_Neue',sans-serif] text-[1.3rem] tracking-[0.12em] text-loja-celular max-[900px]:overflow-hidden max-[900px]:text-ellipsis max-[900px]:whitespace-nowrap max-[900px]:text-[1.05rem]">LOJA DO CELULAR</div>
+        <ul class="flex gap-10 max-[900px]:absolute max-[900px]:left-0 max-[900px]:right-0 max-[900px]:top-[60px] max-[900px]:hidden max-[900px]:w-full max-[900px]:flex-col max-[900px]:gap-0 max-[900px]:overflow-visible max-[900px]:border-b max-[900px]:border-[rgba(245,216,0,0.15)] max-[900px]:bg-[rgba(8,8,8,0.98)] max-[900px]:px-[5%] max-[900px]:pb-4 max-[900px]:pt-2 max-[900px]:backdrop-blur-[16px] max-[900px]:[&.open]:flex" id="nav-links">
+            <li class="max-[900px]:w-full max-[900px]:border-b max-[900px]:border-[rgba(245,216,0,0.12)]"><a href="javascript:void(0)" class="relative text-[0.8rem] font-semibold uppercase tracking-[0.1em] text-white after:absolute after:-bottom-1 after:left-0 after:right-0 after:h-0.5 after:bg-loja-celular after:content-[''] hover:text-white max-[900px]:flex max-[900px]:min-h-12 max-[900px]:items-center max-[900px]:text-[0.82rem]">Início</a></li>
+            <li class="max-[900px]:w-full max-[900px]:border-b max-[900px]:border-[rgba(245,216,0,0.12)]"><a href="#brands" class="relative text-[0.8rem] font-semibold uppercase tracking-[0.1em] text-white/60 transition-colors hover:text-white max-[900px]:flex max-[900px]:min-h-12 max-[900px]:items-center max-[900px]:text-[0.82rem]">Produtos</a></li>
+            <li class="max-[900px]:w-full max-[900px]:border-b max-[900px]:border-[rgba(245,216,0,0.12)]"><a href="#promos" class="relative text-[0.8rem] font-semibold uppercase tracking-[0.1em] text-white/60 transition-colors hover:text-white max-[900px]:flex max-[900px]:min-h-12 max-[900px]:items-center max-[900px]:text-[0.82rem]">Promoções</a></li>
+            <li class="max-[900px]:w-full max-[900px]:border-b max-[900px]:border-[rgba(245,216,0,0.12)]"><a href="#cta" class="relative text-[0.8rem] font-semibold uppercase tracking-[0.1em] text-white/60 transition-colors hover:text-white max-[900px]:flex max-[900px]:min-h-12 max-[900px]:items-center max-[900px]:text-[0.82rem]">Contato</a></li>
+            <li class="hidden max-[900px]:block max-[900px]:w-full max-[900px]:border-b max-[900px]:border-[rgba(245,216,0,0.12)]"><a href="https://wa.me/5511999999999" target="_blank" class="relative flex min-h-12 items-center text-[0.82rem] font-semibold uppercase tracking-[0.1em] text-[#25d366]">WhatsApp <span class="ml-1.5 inline-block rounded-full bg-loja-celular px-1.5 py-px align-middle font-['Barlow_Condensed',sans-serif] text-[10px] font-extrabold tracking-[0.08em] text-[#080808]">DEMO</span></a></li>
         </ul>
-        <a href="https://wa.me/5511999999999" class="btn-whatsapp" target="_blank">
-            <span class="icon">💬</span> WhatsApp
+        <a href="https://wa.me/5511999999999" class="flex items-center gap-1.5 rounded bg-[#25d366] px-4 py-2 text-[0.78rem] font-bold uppercase tracking-[0.08em] text-white transition hover:-translate-y-px hover:bg-[#20bc5a] max-[900px]:hidden" target="_blank">
+            <span class="text-base">💬</span> WhatsApp <span class="inline-block rounded-full bg-[#080808] px-1.5 py-px align-middle font-['Barlow_Condensed',sans-serif] text-[10px] font-extrabold tracking-[0.08em] text-loja-celular">DEMO</span>
         </a>
-        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
-            <span></span>
-            <span></span>
-            <span></span>
+        <button class="menu-toggle group ml-auto hidden h-11 w-11 flex-col justify-center gap-[5px] rounded border border-[rgba(245,216,0,0.35)] bg-transparent p-2.5 max-[900px]:flex" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+            <span class="block h-0.5 w-full bg-loja-celular transition-transform duration-200 group-aria-expanded:translate-y-[7px] group-aria-expanded:rotate-45"></span>
+            <span class="block h-0.5 w-full bg-loja-celular transition-opacity duration-200 group-aria-expanded:opacity-0"></span>
+            <span class="block h-0.5 w-full bg-loja-celular transition-transform duration-200 group-aria-expanded:-translate-y-[7px] group-aria-expanded:-rotate-45"></span>
         </button>
     </nav>
 
     <!-- HERO -->
-    <section class="hero">
-        <div class="hero-bg-glow"></div>
-        <div class="hero-bg-lines"></div>
+    <section class="relative grid min-h-screen grid-cols-2 items-center gap-8 overflow-hidden px-[8%] pb-20 pt-[100px] max-[900px]:grid-cols-1 max-[600px]:px-[5%]">
+        <div class="pointer-events-none absolute left-[55%] top-1/2 h-[600px] w-[600px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(245,216,0,0.08)_0%,transparent_70%)]"></div>
+        <div class="pointer-events-none absolute inset-0 overflow-hidden">
+            <div class="absolute inset-y-0 left-1/2 w-px bg-[rgba(245,216,0,0.06)]"></div>
+        </div>
 
-        <div class="hero-text">
-            <div class="hero-eyebrow">Loja do Celular</div>
-            <h1>
+        <div class="relative z-[1] animate-fade-up">
+            <div class="mb-6 flex items-center gap-3 text-[0.72rem] font-bold uppercase tracking-[0.2em] text-loja-celular before:h-0.5 before:w-8 before:bg-loja-celular before:content-['']">Loja do Celular</div>
+            <h1 class="mb-[0.1em] font-['Bebas_Neue',sans-serif] text-[clamp(4.5rem,9vw,8rem)] leading-[0.92] tracking-[0.02em] text-white max-[480px]:text-[clamp(2.8rem,14vw,4rem)]">
                 OS MELHORES<br>
-                <span class="accent">SMART</span><span class="outline">PHONES</span>
+                <span class="text-loja-celular">SMART</span><span class="text-transparent [-webkit-text-stroke:2px_#f5d800]">PHONES</span>
             </h1>
-            <p class="hero-sub">
+            <p class="my-6 mb-10 max-w-[380px] text-base font-light leading-[1.65] text-white/50">
                 Encontre dispositivos de alta qualidade com ofertas incríveis e uma experiência premium.
             </p>
-            <div class="hero-actions">
-                <a href="#brands" class="btn-primary">Ver Produtos</a>
-                <a href="#promos" class="btn-secondary">Ver Promoções</a>
+            <div class="flex flex-wrap gap-4">
+                <a href="#brands" class="inline-block bg-loja-celular px-8 py-3.5 font-['Barlow',sans-serif] text-[0.82rem] font-extrabold uppercase tracking-[0.12em] text-[#080808] transition hover:-translate-y-0.5 hover:bg-[#ffe033] max-[900px]:min-h-[44px]">Ver Produtos</a>
+                <a href="#promos" class="inline-block border-[1.5px] border-white/25 bg-transparent px-8 py-3.5 text-[0.82rem] font-bold uppercase tracking-[0.12em] text-white transition hover:-translate-y-0.5 hover:border-loja-celular hover:text-loja-celular max-[900px]:min-h-[44px]">Ver Promoções</a>
             </div>
         </div>
 
-        <div class="hero-visual">
-            <div class="phone-container">
-                <div class="phone-glow"></div>
-                <div class="phone-img phone-hero-placeholder" role="img" aria-label="Smartphone em destaque">
-                    <svg viewBox="0 0 120 240" aria-hidden="true">
+        <div class="relative z-[1] flex animate-fade-up-delay items-center justify-center max-[900px]:hidden">
+            <div class="relative flex h-[380px] w-[300px] items-center justify-center">
+                <div class="absolute bottom-5 h-[280px] w-[280px] rounded-full bg-[radial-gradient(circle,rgba(245,216,0,0.22)_0%,transparent_65%)]"></div>
+                <div class="relative z-[1] flex h-[400px] w-[220px] animate-float items-center justify-center rounded-[28px] border border-[rgba(245,216,0,0.25)] bg-[radial-gradient(circle_at_50%_30%,rgba(245,216,0,0.18),rgba(17,17,17,0.9)_65%)] drop-shadow-[0_30px_60px_rgba(0,0,0,0.8)]" role="img" aria-label="Smartphone em destaque">
+                    <svg viewBox="0 0 120 240" aria-hidden="true" class="h-auto w-[70%]">
                         <rect x="6" y="6" width="108" height="228" rx="20" fill="#0b0b0b" stroke="#f5d800" stroke-width="2"/>
                         <rect x="14" y="18" width="92" height="204" rx="12" fill="#f5d800" opacity=".08"/>
                         <rect x="44" y="10" width="32" height="5" rx="2.5" fill="#f5d800" opacity=".5"/>
@@ -70,129 +71,135 @@
                         <path d="M48 120h24M60 108v24" stroke="#f5d800" stroke-width="2"/>
                     </svg>
                 </div>
-                <div class="phone-frame"></div>
+                <div class="absolute inset-0 rounded border border-[rgba(245,216,0,0.1)]"></div>
             </div>
         </div>
     </section>
 
     <!-- BRANDS -->
-    <section class="section-brands" id="brands">
-        <div class="section-label">Marcas em Destaque <span>Nova Temporada</span></div>
-        <div class="brands-grid">
+    <section class="border-y border-[rgba(245,216,0,0.08)] bg-[#111] px-[8%] py-20 max-[600px]:px-[5%]" id="brands">
+        <div class="mb-10 flex items-center gap-4 font-['Barlow_Condensed',sans-serif] text-[0.75rem] font-bold uppercase tracking-[0.2em] text-loja-celular before:h-0.5 before:w-7 before:bg-loja-celular before:content-['']">Marcas em Destaque <span class="text-white/40">Nova Temporada</span></div>
+        <div class="grid grid-cols-3 gap-[1.5px] bg-[rgba(245,216,0,0.08)] max-[900px]:grid-cols-1">
 
-            <div class="brand-card">
-                <span class="brand-badge badge-new">NEW</span>
-                <h3 class="brand-name">iPhone Pro</h3>
-                <p class="brand-tagline">Além. Experimente o futuro da tecnologia móvel.</p>
-                <div class="brand-price">A partir de R$ 1.500</div>
-                <div class="brand-phone-img phone-placeholder" role="img" aria-label="iPhone Pro">
-                    <svg viewBox="0 0 60 110" aria-hidden="true">
+            <div class="brand-card group relative overflow-hidden bg-[#111] px-7 pb-0 pt-8 transition-colors hover:bg-[#1a1a1a]">
+                <span class="absolute inset-x-0 top-0 h-0.5 origin-left scale-x-0 bg-loja-celular transition-transform duration-300 group-hover:scale-x-100"></span>
+                <span class="absolute right-5 top-5 rounded-[2px] bg-loja-celular px-2 py-0.5 text-[0.6rem] font-extrabold uppercase tracking-[0.12em] text-[#080808]">NEW</span>
+                <h3 class="mb-1 font-['Barlow_Condensed',sans-serif] text-[1.6rem] font-extrabold tracking-[0.04em] text-white">iPhone Pro</h3>
+                <p class="mb-4 text-[0.82rem] leading-[1.55] text-white/45">Além. Experimente o futuro da tecnologia móvel.</p>
+                <div class="mb-6 font-['Barlow_Condensed',sans-serif] text-[1.3rem] font-bold tracking-[0.02em] text-loja-celular">A partir de R$ 1.500</div>
+                <div class="mb-6 flex h-[180px] w-full items-center justify-center rounded-2xl border border-[rgba(245,216,0,0.18)] bg-[radial-gradient(circle_at_50%_35%,rgba(245,216,0,0.14),rgba(17,17,17,0.85)_70%)] drop-shadow-[0_10px_30px_rgba(0,0,0,0.6)] transition-transform duration-300 group-hover:-translate-y-2 group-hover:scale-[1.03]" role="img" aria-label="iPhone Pro">
+                    <svg viewBox="0 0 60 110" aria-hidden="true" class="h-auto w-16">
                         <rect x="3" y="3" width="54" height="104" rx="10" fill="#0b0b0b" stroke="#f5d800" stroke-width="1.5"/>
                         <rect x="8" y="10" width="44" height="90" rx="6" fill="#f5d800" opacity=".08"/>
                         <rect x="22" y="6" width="16" height="3" rx="1.5" fill="#f5d800" opacity=".5"/>
                     </svg>
                 </div>
-                <button class="btn-buynow">Comprar Agora</button>
+                <button class="mt-6 block w-full border-t border-[rgba(245,216,0,0.12)] bg-[#1a1a1a] px-0 py-3.5 font-['Barlow',sans-serif] text-[0.8rem] font-bold uppercase tracking-[0.1em] text-white transition hover:bg-loja-celular hover:text-[#080808]">Comprar Agora</button>
             </div>
 
-            <div class="brand-card">
-                <span class="brand-badge badge-value">VALUE</span>
-                <h3 class="brand-name">Samsung</h3>
-                <p class="brand-tagline">A linha S. Inovação que redefine o possível.</p>
-                <div class="brand-price">A partir de R$ 800</div>
-                <div class="brand-phone-img phone-placeholder" role="img" aria-label="Samsung Galaxy">
-                    <svg viewBox="0 0 60 110" aria-hidden="true">
+            <div class="brand-card group relative overflow-hidden bg-[#111] px-7 pb-0 pt-8 transition-colors hover:bg-[#1a1a1a]">
+                <span class="absolute inset-x-0 top-0 h-0.5 origin-left scale-x-0 bg-loja-celular transition-transform duration-300 group-hover:scale-x-100"></span>
+                <span class="absolute right-5 top-5 rounded-[2px] bg-[#c8f000] px-2 py-0.5 text-[0.6rem] font-extrabold uppercase tracking-[0.12em] text-[#080808]">VALUE</span>
+                <h3 class="mb-1 font-['Barlow_Condensed',sans-serif] text-[1.6rem] font-extrabold tracking-[0.04em] text-white">Samsung</h3>
+                <p class="mb-4 text-[0.82rem] leading-[1.55] text-white/45">A linha S. Inovação que redefine o possível.</p>
+                <div class="mb-6 font-['Barlow_Condensed',sans-serif] text-[1.3rem] font-bold tracking-[0.02em] text-loja-celular">A partir de R$ 800</div>
+                <div class="mb-6 flex h-[180px] w-full items-center justify-center rounded-2xl border border-[rgba(245,216,0,0.18)] bg-[radial-gradient(circle_at_50%_35%,rgba(245,216,0,0.14),rgba(17,17,17,0.85)_70%)] drop-shadow-[0_10px_30px_rgba(0,0,0,0.6)] transition-transform duration-300 group-hover:-translate-y-2 group-hover:scale-[1.03]" role="img" aria-label="Samsung Galaxy">
+                    <svg viewBox="0 0 60 110" aria-hidden="true" class="h-auto w-16">
                         <rect x="3" y="3" width="54" height="104" rx="10" fill="#0b0b0b" stroke="#f5d800" stroke-width="1.5"/>
                         <rect x="8" y="10" width="44" height="90" rx="6" fill="#f5d800" opacity=".08"/>
                         <circle cx="30" cy="6.5" r="1.5" fill="#f5d800" opacity=".5"/>
                     </svg>
                 </div>
-                <button class="btn-buynow">Comprar Agora</button>
+                <button class="mt-6 block w-full border-t border-[rgba(245,216,0,0.12)] bg-[#1a1a1a] px-0 py-3.5 font-['Barlow',sans-serif] text-[0.8rem] font-bold uppercase tracking-[0.1em] text-white transition hover:bg-loja-celular hover:text-[#080808]">Comprar Agora</button>
             </div>
 
-            <div class="brand-card">
-                <h3 class="brand-name">Xiaomi</h3>
-                <p class="brand-tagline">Poder na palma da mão. Desempenho sem compromisso.</p>
-                <div class="brand-price">A partir de R$ 800</div>
-                <div class="brand-phone-img phone-placeholder" role="img" aria-label="Xiaomi">
-                    <svg viewBox="0 0 60 110" aria-hidden="true">
+            <div class="brand-card group relative overflow-hidden bg-[#111] px-7 pb-0 pt-8 transition-colors hover:bg-[#1a1a1a]">
+                <span class="absolute inset-x-0 top-0 h-0.5 origin-left scale-x-0 bg-loja-celular transition-transform duration-300 group-hover:scale-x-100"></span>
+                <h3 class="mb-1 font-['Barlow_Condensed',sans-serif] text-[1.6rem] font-extrabold tracking-[0.04em] text-white">Xiaomi</h3>
+                <p class="mb-4 text-[0.82rem] leading-[1.55] text-white/45">Poder na palma da mão. Desempenho sem compromisso.</p>
+                <div class="mb-6 font-['Barlow_Condensed',sans-serif] text-[1.3rem] font-bold tracking-[0.02em] text-loja-celular">A partir de R$ 800</div>
+                <div class="mb-6 flex h-[180px] w-full items-center justify-center rounded-2xl border border-[rgba(245,216,0,0.18)] bg-[radial-gradient(circle_at_50%_35%,rgba(245,216,0,0.14),rgba(17,17,17,0.85)_70%)] drop-shadow-[0_10px_30px_rgba(0,0,0,0.6)] transition-transform duration-300 group-hover:-translate-y-2 group-hover:scale-[1.03]" role="img" aria-label="Xiaomi">
+                    <svg viewBox="0 0 60 110" aria-hidden="true" class="h-auto w-16">
                         <rect x="3" y="3" width="54" height="104" rx="10" fill="#0b0b0b" stroke="#f5d800" stroke-width="1.5"/>
                         <rect x="8" y="10" width="44" height="90" rx="6" fill="#f5d800" opacity=".08"/>
                         <path d="M24 55h12M30 49v12" stroke="#f5d800" stroke-width="1.5" opacity=".6"/>
                     </svg>
                 </div>
-                <button class="btn-buynow">Comprar Agora</button>
+                <button class="mt-6 block w-full border-t border-[rgba(245,216,0,0.12)] bg-[#1a1a1a] px-0 py-3.5 font-['Barlow',sans-serif] text-[0.8rem] font-bold uppercase tracking-[0.1em] text-white transition hover:bg-loja-celular hover:text-[#080808]">Comprar Agora</button>
             </div>
 
         </div>
     </section>
 
     <!-- PROMOS -->
-    <section class="section-promos" id="promos">
-        <div class="promo-card promo-card-a">
-            <span class="promo-tag">Oferta Limitada</span>
-            <h2>ATÉ 40% OFF<br>EM TODOS OS ACESSÓRIOS</h2>
-            <p>Aprimore seu ecossistema tech com carregadores, fones de ouvido e muito mais.</p>
-            <a href="#" class="btn-promo">Ver Promoção</a>
-            <div class="promo-decor"></div>
-            <div class="promo-decor-2"></div>
+    <section class="grid grid-cols-2 gap-[1.5px] bg-[rgba(245,216,0,0.08)] max-[900px]:grid-cols-1" id="promos">
+        <div class="promo-card relative overflow-hidden bg-loja-celular p-12">
+            <span class="mb-5 inline-block rounded-[2px] bg-black/15 px-2.5 py-0.5 text-[0.6rem] font-extrabold uppercase tracking-[0.15em] text-[#080808]">Oferta Limitada</span>
+            <h2 class="mb-4 font-['Bebas_Neue',sans-serif] text-[clamp(2rem,4vw,3.2rem)] leading-[0.95] tracking-[0.02em] text-[#080808]">ATÉ 40% OFF<br>EM TODOS OS ACESSÓRIOS</h2>
+            <p class="mb-7 max-w-[320px] text-sm leading-relaxed text-black/65">Aprimore seu ecossistema tech com carregadores, fones de ouvido e muito mais.</p>
+            <a href="javascript:void(0)" class="inline-block bg-[#080808] px-6 py-3 text-[0.75rem] font-extrabold uppercase tracking-[0.14em] text-white transition hover:-translate-y-0.5 hover:bg-[#222]">Ver Promoção</a>
+            <div class="pointer-events-none absolute -bottom-5 -right-5 h-[180px] w-[180px] rounded-full bg-black/[0.06]"></div>
+            <div class="pointer-events-none absolute bottom-[60px] right-[60px] h-20 w-20 rounded-full bg-black/[0.06]"></div>
         </div>
-        <div class="promo-card promo-card-b">
-            <span class="promo-tag">Flash Sale</span>
-            <h2>OFERTAS 24H:<br>LIQUIDAÇÃO DA ÚLTIMA GERAÇÃO</h2>
-            <p>Os modelos que você ama a preços que você nunca imaginou. Termina à meia-noite.</p>
-            <a href="#" class="btn-promo">Aproveitar</a>
-            <div class="promo-decor"></div>
-            <div class="promo-decor-2"></div>
+        <div class="promo-card relative overflow-hidden bg-[#c8f000] p-12">
+            <span class="mb-5 inline-block rounded-[2px] bg-black/15 px-2.5 py-0.5 text-[0.6rem] font-extrabold uppercase tracking-[0.15em] text-[#080808]">Flash Sale</span>
+            <h2 class="mb-4 font-['Bebas_Neue',sans-serif] text-[clamp(2rem,4vw,3.2rem)] leading-[0.95] tracking-[0.02em] text-[#080808]">OFERTAS 24H:<br>LIQUIDAÇÃO DA ÚLTIMA GERAÇÃO</h2>
+            <p class="mb-7 max-w-[320px] text-sm leading-relaxed text-black/65">Os modelos que você ama a preços que você nunca imaginou. Termina à meia-noite.</p>
+            <a href="javascript:void(0)" class="inline-block bg-[#080808] px-6 py-3 text-[0.75rem] font-extrabold uppercase tracking-[0.14em] text-white transition hover:-translate-y-0.5 hover:bg-[#222]">Aproveitar</a>
+            <div class="pointer-events-none absolute -bottom-5 -right-5 h-[180px] w-[180px] rounded-full bg-black/[0.06]"></div>
+            <div class="pointer-events-none absolute bottom-[60px] right-[60px] h-20 w-20 rounded-full bg-black/[0.06]"></div>
         </div>
     </section>
 
     <!-- FEATURES -->
-    <section class="section-features">
-        <div class="section-label">Por que escolher a gente?</div>
-        <div class="features-grid">
-            <div class="feature-item">
-                <div class="feature-icon">🛡️</div>
-                <h4>Produtos Originais</h4>
-                <p>Dispositivos 100% autênticos diretamente de fabricantes certificados.</p>
+    <section class="border-t border-[rgba(245,216,0,0.08)] bg-[#111] px-[8%] py-20 max-[600px]:px-[5%]">
+        <div class="mb-10 flex items-center gap-4 font-['Barlow_Condensed',sans-serif] text-[0.75rem] font-bold uppercase tracking-[0.2em] text-loja-celular before:h-0.5 before:w-7 before:bg-loja-celular before:content-['']">Por que escolher a gente?</div>
+        <div class="grid grid-cols-4 border border-[rgba(245,216,0,0.1)] max-[900px]:grid-cols-2 max-[600px]:grid-cols-1">
+            <div class="feature-item group border-r border-[rgba(245,216,0,0.1)] px-8 py-10 text-center transition-colors hover:bg-[rgba(245,216,0,0.04)] last:border-r-0 max-[900px]:[&:nth-child(even)]:border-r-0 max-[600px]:border-b max-[600px]:border-r-0 max-[600px]:last:border-b-0">
+                <div class="mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-full border border-[rgba(245,216,0,0.2)] bg-[rgba(245,216,0,0.08)] text-[1.4rem] transition-colors group-hover:bg-[rgba(245,216,0,0.15)]">🛡️</div>
+                <h4 class="mb-2 font-['Barlow_Condensed',sans-serif] text-[0.95rem] font-extrabold uppercase tracking-[0.08em] text-white">Produtos Originais</h4>
+                <p class="text-[0.82rem] leading-relaxed text-white/40">Dispositivos 100% autênticos diretamente de fabricantes certificados.</p>
             </div>
-            <div class="feature-item">
-                <div class="feature-icon">✅</div>
-                <h4>Garantia Inclusa</h4>
-                <p>Cobertura completa e suporte local para sua tranquilidade.</p>
+            <div class="feature-item group border-r border-[rgba(245,216,0,0.1)] px-8 py-10 text-center transition-colors hover:bg-[rgba(245,216,0,0.04)] last:border-r-0 max-[900px]:[&:nth-child(even)]:border-r-0 max-[600px]:border-b max-[600px]:border-r-0 max-[600px]:last:border-b-0">
+                <div class="mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-full border border-[rgba(245,216,0,0.2)] bg-[rgba(245,216,0,0.08)] text-[1.4rem] transition-colors group-hover:bg-[rgba(245,216,0,0.15)]">✅</div>
+                <h4 class="mb-2 font-['Barlow_Condensed',sans-serif] text-[0.95rem] font-extrabold uppercase tracking-[0.08em] text-white">Garantia Inclusa</h4>
+                <p class="text-[0.82rem] leading-relaxed text-white/40">Cobertura completa e suporte local para sua tranquilidade.</p>
             </div>
-            <div class="feature-item">
-                <div class="feature-icon"></div>
-                <h4>Atendimento Rápido</h4>
-                <p>Assistência especializada quando você precisar, por qualquer canal.</p>
+            <div class="feature-item group border-r border-[rgba(245,216,0,0.1)] px-8 py-10 text-center transition-colors hover:bg-[rgba(245,216,0,0.04)] last:border-r-0 max-[900px]:[&:nth-child(even)]:border-r-0 max-[600px]:border-b max-[600px]:border-r-0 max-[600px]:last:border-b-0">
+                <div class="mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-full border border-[rgba(245,216,0,0.2)] bg-[rgba(245,216,0,0.08)] text-[1.4rem] transition-colors group-hover:bg-[rgba(245,216,0,0.15)]">💬</div>
+                <h4 class="mb-2 font-['Barlow_Condensed',sans-serif] text-[0.95rem] font-extrabold uppercase tracking-[0.08em] text-white">Atendimento Rápido</h4>
+                <p class="text-[0.82rem] leading-relaxed text-white/40">Assistência especializada quando você precisar, por qualquer canal.</p>
             </div>
-            <div class="feature-item">
-                <div class="feature-icon">💰</div>
-                <h4>Preços Competitivos</h4>
-                <p>As melhores ofertas do mercado, garantidas.</p>
+            <div class="feature-item group border-r border-[rgba(245,216,0,0.1)] px-8 py-10 text-center transition-colors hover:bg-[rgba(245,216,0,0.04)] last:border-r-0 max-[900px]:[&:nth-child(even)]:border-r-0 max-[600px]:border-b max-[600px]:border-r-0 max-[600px]:last:border-b-0">
+                <div class="mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-full border border-[rgba(245,216,0,0.2)] bg-[rgba(245,216,0,0.08)] text-[1.4rem] transition-colors group-hover:bg-[rgba(245,216,0,0.15)]">💰</div>
+                <h4 class="mb-2 font-['Barlow_Condensed',sans-serif] text-[0.95rem] font-extrabold uppercase tracking-[0.08em] text-white">Preços Competitivos</h4>
+                <p class="text-[0.82rem] leading-relaxed text-white/40">As melhores ofertas do mercado, garantidas.</p>
             </div>
         </div>
     </section>
 
     <!-- CTA -->
-    <section class="section-cta" id="cta">
-        <div class="cta-eyebrow">Pronto para mais?</div>
-        <h2>PRONTO PARA<br><span>TROCAR?</span></h2>
-        <p>Nossos especialistas estão prontos para ajudá-lo a encontrar o aparelho ideal. Receba recomendações personalizadas e descontos exclusivos pelo WhatsApp.</p>
-        <a href="https://wa.me/5511999999999" class="btn-cta-whatsapp" target="_blank">
-            <span class="icon">💬</span> Falar no WhatsApp
-        </a>
+    <section class="relative overflow-hidden bg-[#080808] px-[8%] py-28 text-center max-[600px]:px-[5%] max-[600px]:py-16" id="cta">
+        <div class="pointer-events-none absolute left-1/2 top-1/2 h-[700px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(245,216,0,0.05)_0%,transparent_65%)]"></div>
+        <div class="relative">
+            <div class="mb-6 text-[0.72rem] font-bold uppercase tracking-[0.2em] text-loja-celular">Pronto para mais?</div>
+            <h2 class="mb-[0.05em] font-['Bebas_Neue',sans-serif] text-[clamp(3rem,7vw,6rem)] leading-[0.92] tracking-[0.04em] text-white max-[480px]:text-[clamp(2.4rem,12vw,4rem)]">PRONTO PARA<br><span class="text-loja-celular">TROCAR?</span></h2>
+            <p class="mx-auto mb-10 mt-6 max-w-[520px] text-[0.95rem] font-light leading-[1.7] text-white/45">Nossos especialistas estão prontos para ajudá-lo a encontrar o aparelho ideal. Receba recomendações personalizadas e descontos exclusivos pelo WhatsApp.</p>
+            <a href="https://wa.me/5511999999999" class="inline-flex min-h-[44px] items-center gap-2.5 bg-[#25d366] px-10 py-4 text-[0.85rem] font-extrabold uppercase tracking-[0.12em] text-white transition hover:-translate-y-[3px] hover:bg-[#1db954]" target="_blank">
+                <span class="text-base">💬</span> Falar no WhatsApp <span class="inline-block rounded-full bg-[#080808] px-1.5 py-px align-middle font-['Barlow_Condensed',sans-serif] text-[10px] font-extrabold tracking-[0.08em] text-loja-celular">DEMO</span>
+            </a>
+        </div>
     </section>
 
     <!-- FOOTER -->
-    <footer>
-        <div class="footer-logo">LOJA DO CELULAR</div>
-        <p class="footer-copy">© 2026 Loja do Celular.</p>
-        <ul class="footer-links">
-            <li><a href="../index.html" class="back-to-lab">← Interface.Lab</a></li>
-            <li><a href="#">WhatsApp</a></li>
-            <li><a href="#">Política de Privacidade</a></li>
-            <li><a href="#">Termos de Serviço</a></li>
+    <footer class="flex flex-wrap items-center justify-between gap-4 border-t border-[rgba(245,216,0,0.1)] bg-[#040404] px-[8%] py-8 max-[900px]:flex-col max-[900px]:text-center">
+        <div class="font-['Bebas_Neue',sans-serif] text-[1.1rem] tracking-[0.1em] text-loja-celular">LOJA DO CELULAR</div>
+        <p class="text-[0.72rem] uppercase tracking-[0.06em] text-white/20">© 2026 Loja do Celular.</p>
+        <ul class="flex gap-8 max-[900px]:justify-center max-[480px]:flex-wrap max-[480px]:gap-x-6 max-[480px]:gap-y-3">
+            <li><a href="../index.html" class="text-[0.72rem] font-semibold uppercase tracking-[0.1em] text-loja-celular transition hover:-translate-x-1 hover:text-white max-[480px]:inline-flex max-[480px]:min-h-[44px] max-[480px]:items-center">← Interface.Lab</a></li>
+            <li><a href="javascript:void(0)" class="text-[0.72rem] font-semibold uppercase tracking-[0.1em] text-white/30 transition-colors hover:text-loja-celular">WhatsApp</a></li>
+            <li><a href="javascript:void(0)" class="text-[0.72rem] font-semibold uppercase tracking-[0.1em] text-white/30 transition-colors hover:text-loja-celular">Política de Privacidade</a></li>
+            <li><a href="javascript:void(0)" class="text-[0.72rem] font-semibold uppercase tracking-[0.1em] text-white/30 transition-colors hover:text-loja-celular">Termos de Serviço</a></li>
         </ul>
     </footer>
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração de desinfetante">
+  <rect width="400" height="300" fill="#ecfdf5"/>
+  <circle cx="200" cy="150" r="110" fill="#fff" fill-opacity=".7"/>
+  <g transform="translate(140 60)">
+    <rect x="24" y="55" width="72" height="150" rx="16" fill="#22C55E"/>
+    <rect x="40" y="30" width="40" height="30" rx="4" fill="#15803d"/>
+    <rect x="30" y="18" width="60" height="16" rx="4" fill="#166534"/>
+    <rect x="12" y="95" width="96" height="70" rx="8" fill="#fff" fill-opacity=".92"/>
+    <text x="60" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#15803d">DESINFETANTE</text>
+    <text x="60" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#22C55E">lavanda</text>
+    <rect x="36" y="70" width="20" height="12" rx="6" fill="#fff" fill-opacity=".35"/>
+  </g>
+  <g fill="#22C55E" fill-opacity=".3"><circle cx="100" cy="90" r="10"/><circle cx="305" cy="210" r="14"/><circle cx="320" cy="180" r="6"/></g>
+  <path d="M300 80 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#FACC15"/>
+</svg>

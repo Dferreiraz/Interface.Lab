@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Navalha de barbeiro">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#241f0d"/>
+      <stop offset="100%" stop-color="#111"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f4f4"/>
+      <stop offset="50%" stop-color="#9a9a9a"/>
+      <stop offset="100%" stop-color="#e8e8e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="300" cy="200" r="150" fill="none" stroke="#F5C518" stroke-opacity=".12" stroke-width="2"/>
+  <g transform="translate(110 120) rotate(-14)">
+    <rect x="0" y="0" width="330" height="46" rx="8" fill="url(#steel)"/>
+    <rect x="0" y="10" width="330" height="8" fill="#fff" opacity=".55"/>
+    <path d="M330 23 l52 12 -52 12z" fill="#d9d9d9"/>
+    <rect x="20" y="46" width="250" height="96" rx="22" fill="#1c1c1c" stroke="#F5C518" stroke-width="4"/>
+    <circle cx="80" cy="94" r="7" fill="#F5C518"/>
+    <circle cx="140" cy="94" r="7" fill="#F5C518"/>
+    <circle cx="200" cy="94" r="7" fill="#F5C518"/>
+  </g>
+  <g fill="#F5C518" fill-opacity=".6">
+    <path d="M470 80 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6z"/>
+    <path d="M120 300 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z"/>
+  </g>
+</svg>

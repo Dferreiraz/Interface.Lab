@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração de acessórios de limpeza">
+  <rect width="400" height="300" fill="#f0f9ff"/>
+  <circle cx="200" cy="150" r="110" fill="#fff" fill-opacity=".7"/>
+  <g transform="translate(110 100)">
+    <path d="M0 20 H110 L98 150 H12 Z" fill="#0066FF"/>
+    <rect x="-4" y="12" width="118" height="14" rx="7" fill="#0047b3"/>
+    <path d="M8 24 C22 -30 88 -30 102 24" fill="none" stroke="#0047b3" stroke-width="8"/>
+  </g>
+  <g transform="translate(270 70)">
+    <rect x="20" y="40" width="10" height="170" rx="5" fill="#9a6b3f"/>
+    <path d="M-6 40 H56 L50 78 H0 Z" fill="#FACC15"/>
+    <g stroke="#b8b8b8" stroke-width="3">
+      <path d="M2 78 L0 96M8 78 L7 96M14 78 L14 96M20 78 L21 96M26 78 L28 96M32 78 L35 96M38 78 L42 96M44 78 L49 96"/>
+    </g>
+  </g>
+  <g transform="translate(80 220)">
+    <rect x="0" y="0" width="80" height="40" rx="10" fill="#22C55E"/>
+    <rect x="0" y="0" width="80" height="14" rx="7" fill="#15803d"/>
+  </g>
+  <g fill="#0066FF" fill-opacity=".3"><circle cx="210" cy="70" r="10"/><circle cx="330" cy="220" r="8"/></g>
+</svg>
