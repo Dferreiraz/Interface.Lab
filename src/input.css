@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Reset mínimo escopado ao hub. Preflight está desativado e os CSS dos
+   projetos trazem seus próprios resets, então nada aqui vaza para eles. */
+@layer base {
+  .lab-hub,
+  .lab-hub *,
+  .lab-hub *::before,
+  .lab-hub *::after {
+    box-sizing: border-box;
+    border-width: 0;
+    border-style: solid;
+  }
+
+  .lab-hub {
+    margin: 0;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  .lab-hub img,
+  .lab-hub svg,
+  .lab-hub video {
+    display: block;
+    max-width: 100%;
+  }
+
+  .lab-hub button,
+  .lab-hub input,
+  .lab-hub select,
+  .lab-hub textarea {
+    font: inherit;
+    color: inherit;
+  }
+
+  .lab-hub a {
+    color: inherit;
+    text-decoration: inherit;
+  }
+
+  /* Base da demo Consulta de CEP (migrada para utilitários) */
+  .cep-page,
+  .cep-page *,
+  .cep-page *::before,
+  .cep-page *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  .cep-page button,
+  .cep-page :where(input) {
+    font: inherit;
+  }
+
+  .cep-page :where(button) {
+    cursor: pointer;
+    border: none;
+    background: none;
+  }
+
+  .cep-page :where(input) {
+    border: none;
+    outline: none;
+  }
+}
+
+@layer components {
+  /* Hub: gradiente de título reaproveitado do design original */
+  .lab-title-gradient {
+    background: linear-gradient(135deg, #fff 0%, #94a3b8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .lab-topbar-gradient {
+    background: linear-gradient(
+      90deg,
+      #9130f4 0%,
+      #f5d800 20%,
+      #38ef7d 40%,
+      #b0cb1f 60%,
+      #0066ff 80%,
+      #f5c518 100%
+    );
+  }
+}

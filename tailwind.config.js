@@ -1,0 +1,59 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    './index.html',
+    './barbearia/index.html',
+    './consulta-de-cep/index.html',
+    './e-commerce/index.html',
+    './fintech/index.html',
+    './loja-de-limpeza/index.html',
+    './loja-do-celular/index.html',
+    './src/**/*.{js,css}'
+  ],
+  theme: {
+    extend: {
+      colors: {
+        lab: {
+          bg: '#0a0a0f',
+          surface: '#15151f',
+          card: '#1a1a26',
+          text: '#f8fafc',
+          muted: '#94a3b8',
+          border: '#2a2a3a'
+        },
+        fintech: '#9130F4',
+        'loja-celular': '#f5d800',
+        cep: '#38ef7d',
+        ecommerce: '#B0CB1F',
+        limpeza: '#0066FF',
+        barbearia: '#F5C518'
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif']
+      },
+      borderRadius: {
+        card: '14px'
+      },
+      keyframes: {
+        'fade-in': {
+          from: { opacity: '0', transform: 'translateY(10px)' },
+          to: { opacity: '1', transform: 'translateY(0)' }
+        },
+        'fade-in-up': {
+          from: { opacity: '0', transform: 'translateY(20px)' },
+          to: { opacity: '1', transform: 'translateY(0)' }
+        }
+      },
+      animation: {
+        'fade-in': 'fade-in 0.4s ease forwards',
+        'fade-in-up': 'fade-in-up 0.6s ease both'
+      }
+    }
+  },
+  plugins: [],
+  corePlugins: {
+    // Os CSS dos projetos trazem seus próprios resets; o hub usa um reset
+    // escopado em src/input.css para não vazar estilos para as demos.
+    preflight: false
+  }
+}
