@@ -4,8 +4,8 @@
   "private": true,
   "description": "Laboratório de interfaces web: hub + 6 projetos em HTML puro, JavaScript vanilla e Tailwind CSS via CLI.",
   "scripts": {
-    "build:css": "npx tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
-    "watch:css": "npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch"
+    "build:css": "npx tailwindcss -i ./src/input.css -o ./css/tailwind.css --minify",
+    "watch:css": "npx tailwindcss -i ./src/input.css -o ./css/tailwind.css --watch"
   },
   "devDependencies": {
     "tailwindcss": "^3.4.19"
