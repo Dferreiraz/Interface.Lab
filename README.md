@@ -69,6 +69,24 @@ O laboratório reúne projetos com diferentes propostas visuais e funcionais, ca
 
 ---
 
+## 📸 Demonstração
+
+> 🔗 **Deploy:** https://dferreiraz.github.io/Interface.Lab/
+
+| Projeto | Desktop (1440×900) | Mobile (390×844) |
+|---|---|---|
+| **Interface.Lab (hub)** | <img src="docs/screenshots/hub.png" width="360" alt="Hub Interface.Lab no desktop"> | <img src="docs/screenshots/mobile/hub.png" width="150" alt="Hub Interface.Lab no mobile"> |
+| **Fintech** | <img src="docs/screenshots/fintech.png" width="360" alt="Fintech no desktop"> | <img src="docs/screenshots/mobile/fintech.png" width="150" alt="Fintech no mobile"> |
+| **Loja do Celular** | <img src="docs/screenshots/loja-celular.png" width="360" alt="Loja do Celular no desktop"> | <img src="docs/screenshots/mobile/loja-celular.png" width="150" alt="Loja do Celular no mobile"> |
+| **Consulta de CEP** | <img src="docs/screenshots/consulta-cep.png" width="360" alt="Consulta de CEP no desktop"> | <img src="docs/screenshots/mobile/consulta-cep.png" width="150" alt="Consulta de CEP no mobile"> |
+| **E-Commerce** | <img src="docs/screenshots/ecommerce.png" width="360" alt="E-Commerce no desktop"> | <img src="docs/screenshots/mobile/ecommerce.png" width="150" alt="E-Commerce no mobile"> |
+| **Loja de Limpeza** | <img src="docs/screenshots/loja-limpeza.png" width="360" alt="Loja de Limpeza no desktop"> | <img src="docs/screenshots/mobile/loja-limpeza.png" width="150" alt="Loja de Limpeza no mobile"> |
+| **Barbearia Clássica** | <img src="docs/screenshots/barbearia.png" width="360" alt="Barbearia no desktop"> | <img src="docs/screenshots/mobile/barbearia.png" width="150" alt="Barbearia no mobile"> |
+
+> Capturas desktop em 1440×900 e mobile em 390×844 (em moldura de telefone). Geradas com Chrome headless via DevTools Protocol.
+
+---
+
 ## 🧠 Conceitos praticados
 
 Ao longo dos projetos, o laboratório aborda conceitos importantes para a construção de interfaces web.
