@@ -2,20 +2,22 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="./tailwind-config.js"></script>
+    <link rel="stylesheet" href="./base.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Interface.Lab: laboratório de interfaces web com projetos de UI/UX, design responsivo e JavaScript vanilla.">
     <title>Interface.Lab | Davi Ferreira</title>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
-    <link rel="stylesheet" href="./css/tailwind.css">
 </head>
 <body class="lab-hub flex min-h-screen flex-col bg-lab-bg font-sans text-lab-text antialiased">
 
     <header class="relative overflow-hidden border-b border-lab-border bg-[radial-gradient(circle_at_50%_0%,rgba(145,48,244,0.14),transparent_62%)] pt-20 pb-14 text-center max-[768px]:pt-12 max-[768px]:pb-8 max-[480px]:pt-10 max-[480px]:pb-7">
-        <span class="lab-topbar-gradient absolute left-0 top-0 h-[3px] w-full" aria-hidden="true"></span>
+        <span class="absolute left-0 top-0 h-[3px] w-full bg-[linear-gradient(90deg,#9130f4_0%,#f5d800_20%,#38ef7d_40%,#b0cb1f_60%,#0066ff_80%,#f5c518_100%)]" aria-hidden="true"></span>
         <div class="mx-auto w-full max-w-[1200px] px-6">
             <div class="mb-6 flex items-center justify-center gap-3">
                 <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-fintech to-loja-celular text-2xl font-bold text-white">UI</div>
-                <h1 class="lab-title-gradient text-5xl font-extrabold tracking-[-0.05em] max-[768px]:text-[2.2rem] max-[480px]:text-[1.9rem]">Interface.Lab</h1>
+                <h1 class="bg-gradient-to-br from-white to-slate-400 bg-clip-text text-transparent text-5xl font-extrabold tracking-[-0.05em] max-[768px]:text-[2.2rem] max-[480px]:text-[1.9rem]">Interface.Lab</h1>
             </div>
             <p class="mx-auto mb-10 max-w-[600px] text-lg text-lab-muted max-[480px]:text-base">
                 Laboratório de interfaces web com projetos independentes para dominar layout,
