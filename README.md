@@ -136,15 +136,15 @@ As seguintes tecnologias são utilizadas no desenvolvimento dos projetos.
 ### Front-End
 
 - **HTML5** — Estruturação semântica e organização do conteúdo.
-- **Tailwind CSS (via CLI)** — Estilização por utilitários, design tokens e responsividade.
+- **Tailwind CSS (via CDN)** — Estilização por utilitários, design tokens e responsividade.
 - **JavaScript Vanilla (ES6+)** — Lógica, manipulação do DOM e interatividade.
 - **Fetch API** — Comunicação com APIs externas e obtenção de dados.
 
 ### Ferramentas
 
-- **Node.js / npm** — Execução do Tailwind CLI e gerenciamento de dependências.
-- **Tailwind CSS CLI** — Compilação do CSS utilitário (`src/input.css` → `css/tailwind.css`).
+- **Tailwind Play CDN** — Carregamento do Tailwind sem etapa de build (`tailwind-config.js` centraliza os tokens).
 - **Visual Studio Code** — Ambiente de desenvolvimento.
+- **Live Server (opcional)** — Execução local das páginas.
 - **Git** — Controle de versão.
 - **GitHub** — Hospedagem do código e acompanhamento da evolução do projeto.
 
@@ -152,37 +152,11 @@ As seguintes tecnologias são utilizadas no desenvolvimento dos projetos.
 
 ## 🚀 Como rodar
 
-### 1. Clone o repositório
+Abra o `index.html` da raiz no navegador para acessar o hub, ou o `index.html` de cada projeto.
 
-```bash
-git clone https://github.com/Dferreiraz/Interface.Lab.git
-cd Interface.Lab
-```
+Também é possível usar a extensão **Live Server** do VS Code (ou qualquer servidor estático) para servir a pasta do repositório.
 
-### 2. Instale as dependências
-
-```bash
-npm install
-```
-
-### 3. Compile o Tailwind
-
-```bash
-# durante o desenvolvimento (recompila ao salvar)
-npm run watch:css
-
-# ou apenas uma vez, minificado
-npm run build:css
-```
-
-O CLI gera `css/tailwind.css` a partir de `src/input.css`. O CSS compilado é versionado para que o deploy no GitHub Pages o inclua.
-
-### 4. Abra no navegador
-
-Abra o `index.html` da raiz para acessar o hub, ou o `index.html` de cada projeto.
-Também é possível usar a extensão **Live Server** do VS Code.
-
-> **Observação:** o CSS precisa estar compilado (`css/tailwind.css`) para as páginas renderizarem corretamente. Projetos que usam APIs externas (ViaCEP) dependem de conexão com a internet.
+> **Observação:** o Tailwind é carregado via CDN, então é necessária conexão com a internet. Projetos que usam APIs externas (ViaCEP) também dependem de conexão.
 
 ---
 
@@ -195,14 +169,8 @@ Interface.Lab/
 ├── LICENSE
 ├── README.md
 ├── index.html
-├── package.json
-├── tailwind.config.js
-│
-├── src/
-│   └── input.css          # entry do Tailwind (@tailwind base/components/utilities)
-│
-├── css/
-│   └── tailwind.css       # gerado pelo CLI (versionado)
+├── tailwind-config.js     # tokens do tema (Tailwind CDN)
+├── base.css               # reset mínimo compartilhado
 │
 ├── docs/
 │   └── screenshots/       # capturas desktop e mobile

@@ -1,15 +1,11 @@
-/** @type {import('tailwindcss').Config} */
-module.exports = {
-  content: [
-    './index.html',
-    './barbearia/index.html',
-    './consulta-de-cep/index.html',
-    './e-commerce/index.html',
-    './fintech/index.html',
-    './loja-de-limpeza/index.html',
-    './loja-do-celular/index.html',
-    './src/**/*.{js,css}'
-  ],
+/* Configuração compartilhada do Tailwind Play CDN.
+   Carregada depois de https://cdn.tailwindcss.com em todas as páginas.
+   Mantém os mesmos tokens do antigo tailwind.config.js. */
+tailwind.config = {
+  corePlugins: {
+    // Reset próprio em base.css (as páginas dependem dos padrões do navegador para headings).
+    preflight: false
+  },
   theme: {
     extend: {
       colors: {
@@ -93,11 +89,5 @@ module.exports = {
         'fade-in-up': 'fade-in-up 0.6s ease both'
       }
     }
-  },
-  plugins: [],
-  corePlugins: {
-    // Os CSS dos projetos trazem seus próprios resets; o hub usa um reset
-    // escopado em src/input.css para não vazar estilos para as demos.
-    preflight: false
   }
 }
