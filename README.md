@@ -10,6 +10,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/JavaScript-ES6%2B-yellow?style=flat&logo=javascript&logoColor=black" alt="JavaScript ES6+">
   <img src="https://img.shields.io/badge/UI%2FUX-Design%20Web-8A2BE2" alt="UI/UX">
   <img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-orange" alt="Status">
@@ -117,48 +118,53 @@ As seguintes tecnologias são utilizadas no desenvolvimento dos projetos.
 ### Front-End
 
 - **HTML5** — Estruturação semântica e organização do conteúdo.
-- **CSS3** — Estilização, layouts, animações e design responsivo.
-- **JavaScript ES6+** — Lógica, manipulação do DOM e interatividade.
+- **Tailwind CSS (via CLI)** — Estilização por utilitários, design tokens e responsividade.
+- **JavaScript Vanilla (ES6+)** — Lógica, manipulação do DOM e interatividade.
 - **Fetch API** — Comunicação com APIs externas e obtenção de dados.
 
 ### Ferramentas
 
+- **Node.js / npm** — Execução do Tailwind CLI e gerenciamento de dependências.
+- **Tailwind CSS CLI** — Compilação do CSS utilitário (`src/input.css` → `dist/output.css`).
 - **Visual Studio Code** — Ambiente de desenvolvimento.
-- **Live Server** — Execução local das páginas durante o desenvolvimento.
 - **Git** — Controle de versão.
 - **GitHub** — Hospedagem do código e acompanhamento da evolução do projeto.
 
 ---
 
-## 🚀 Como executar o projeto
+## 🚀 Como rodar
 
 ### 1. Clone o repositório
 
 ```bash
 git clone https://github.com/Dferreiraz/Interface.Lab.git
-```
-
-### 2. Entre na pasta do projeto
-
-```bash
 cd Interface.Lab
 ```
 
-### 3. Abra o projeto no Visual Studio Code
+### 2. Instale as dependências
 
 ```bash
-code .
+npm install
 ```
 
-### 4. Execute no navegador
+### 3. Compile o Tailwind
 
-Abra o arquivo `index.html` localizado na raiz do projeto para acessar o menu principal.
+```bash
+# durante o desenvolvimento (recompila ao salvar)
+npm run watch:css
 
-Você também pode utilizar a extensão **Live Server** no VS Code para executar a página localmente e facilitar os testes durante o desenvolvimento.
+# ou apenas uma vez, minificado
+npm run build:css
+```
 
-Para acessar um projeto específico, abra o arquivo `index.html` correspondente à sua pasta.
+O CLI gera `dist/output.css` a partir de `src/input.css` (o `dist/` não é versionado).
 
-> **Observação:** projetos que utilizam APIs externas podem depender de uma conexão com a internet. A utilização do Live Server também é recomendada para evitar limitações relacionadas à execução direta de arquivos locais no navegador.
+### 4. Abra no navegador
+
+Abra o `index.html` da raiz para acessar o hub, ou o `index.html` de cada projeto.
+Também é possível usar a extensão **Live Server** do VS Code.
+
+> **Observação:** o CSS precisa estar compilado (`dist/output.css`) para as páginas renderizarem corretamente. Projetos que usam APIs externas (ViaCEP) dependem de conexão com a internet.
 
 ---
 
@@ -168,63 +174,50 @@ Para acessar um projeto específico, abra o arquivo `index.html` correspondente 
 Interface.Lab/
 │
 ├── .gitignore
-├── index.html
+├── LICENSE
 ├── README.md
+├── index.html
+├── package.json
+├── tailwind.config.js
 │
-├── css/
-│   ├── global.css
-│   └── styles.css
+├── src/
+│   └── input.css          # entry do Tailwind (@tailwind base/components/utilities)
+│
+├── dist/                  # gerado pelo CLI (não versionado)
+│   └── output.css
+│
+├── docs/
+│   └── screenshots/       # capturas desktop e mobile
 │
 ├── fintech/
 │   ├── index.html
-│   ├── css/
-│   │   ├── global.css
-│   │   └── styles.css
+│   ├── js/script.js
 │   └── assets/
 │
 ├── loja-do-celular/
 │   ├── index.html
-│   ├── css/
-│   │   ├── global.css
-│   │   └── styles.css
-│   ├── js/
-│   │   └── script.js
+│   ├── js/script.js
 │   └── assets/
 │
 ├── consulta-de-cep/
 │   ├── index.html
-│   ├── css/
-│   │   ├── global.css
-│   │   └── styles.css
-│   └── js/
-│       └── script.js
+│   ├── js/script.js
+│   └── assets/
 │
 ├── e-commerce/
 │   ├── index.html
-│   ├── css/
-│   │   ├── global.css
-│   │   └── styles.css
-│   ├── js/
-│   │   └── script.js
+│   ├── js/script.js
 │   └── assets/
 │
 ├── loja-de-limpeza/
 │   ├── index.html
-│   ├── css/
-│   │   ├── global.css
-│   │   └── styles.css
+│   ├── js/script.js
 │   └── assets/
-│       └── img/
 │
 └── barbearia/
     ├── index.html
-    ├── css/
-    │   ├── global.css
-    │   └── styles.css
-    ├── js/
-    │   └── script.js
+    ├── js/script.js
     └── assets/
-        └── img/
 ```
 
 > A estrutura acima representa a organização prevista para o laboratório. Os diretórios `css/`, `js/` e `assets/` podem variar conforme as necessidades e a implementação de cada projeto.
