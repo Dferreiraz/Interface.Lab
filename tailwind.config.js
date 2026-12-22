@@ -38,10 +38,26 @@ module.exports = {
           ink: '#1f2937',
           muted: '#50545c'
         },
-        barbearia: '#F5C518'
+        barbearia: {
+          DEFAULT: '#F5C518',
+          dark: '#c9a200',
+          light: '#ffe066',
+          black: '#0a0a0a',
+          surface: '#111111',
+          surface2: '#1a1a1a',
+          surface3: '#222222',
+          gray: '#2a2a2a',
+          gray2: '#3a3a3a',
+          text: '#e8e8e8',
+          muted: '#888888',
+          red: '#c0392b'
+        }
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif']
+        sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+        display: ['Bebas Neue', 'sans-serif'],
+        heading: ['Playfair Display', 'serif'],
+        body: ['Montserrat', 'sans-serif']
       },
       borderRadius: {
         card: '14px'
@@ -53,6 +69,10 @@ module.exports = {
         },
         'fade-up': {
           from: { opacity: '0', transform: 'translateY(28px)' },
+          to: { opacity: '1', transform: 'translateY(0)' }
+        },
+        'fade-in-down': {
+          from: { opacity: '0', transform: 'translateY(-20px)' },
           to: { opacity: '1', transform: 'translateY(0)' }
         },
         'fade-in': {
@@ -68,6 +88,7 @@ module.exports = {
         float: 'float 4s ease-in-out infinite',
         'fade-up': 'fade-up 0.8s ease both',
         'fade-up-delay': 'fade-up 0.8s 0.15s ease both',
+        'fade-in-down': 'fade-in-down 0.6s ease both',
         'fade-in': 'fade-in 0.4s ease forwards',
         'fade-in-up': 'fade-in-up 0.6s ease both'
       }
