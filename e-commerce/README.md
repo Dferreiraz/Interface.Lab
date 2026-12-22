@@ -64,7 +64,7 @@ O projeto reúne os principais elementos visuais e interativos de uma página de
 | **Formulário de checkout** | Disponibiliza campos para preenchimento dos dados pessoais e do endereço de entrega. |
 | **Consulta automática de CEP** | Busca informações de endereço por meio da API ViaCEP. |
 | **Preenchimento automático** | Preenche campos como rua, bairro e estado com os dados retornados pela API. |
-| **Validação de formulário** | Verifica os campos obrigatórios e a formatação das entradas. |
+| **Validação nativa** | Verifica apenas os campos obrigatórios (`required`). O CPF não possui validação real nesta demo. |
 | **Footer completo** | Reúne links de navegação, contato e redes sociais. |
 | **Layout responsivo** | Adapta a interface para diferentes tamanhos de tela. |
 
@@ -96,7 +96,7 @@ O projeto reúne os principais elementos visuais e interativos de uma página de
 - Seleção e atualização de elementos HTML.
 - Captura de eventos de formulário e interação.
 - Implementação da seleção de variantes de cor.
-- Validação de campos e formatação de entradas.
+- Validação nativa de campos obrigatórios e máscara de CEP (CPF sem validação real).
 - Atualização automática dos campos de endereço.
 - Integração com serviços externos por meio da Fetch API.
 

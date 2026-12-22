@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração de cloro">
+  <rect width="400" height="300" fill="#fefce8"/>
+  <circle cx="200" cy="150" r="110" fill="#fff" fill-opacity=".7"/>
+  <g transform="translate(150 55)">
+    <rect x="14" y="55" width="72" height="145" rx="16" fill="#FACC15"/>
+    <rect x="32" y="28" width="36" height="30" rx="4" fill="#ca8a04"/>
+    <rect x="24" y="16" width="52" height="14" rx="4" fill="#a16207"/>
+    <rect x="4" y="95" width="92" height="64" rx="8" fill="#fff" fill-opacity=".92"/>
+    <text x="50" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#a16207">CLORO</text>
+    <text x="50" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#ca8a04">multiuso</text>
+    <rect x="26" y="72" width="16" height="10" rx="5" fill="#fff" fill-opacity=".4"/>
+  </g>
+  <g fill="#FACC15" fill-opacity=".45"><circle cx="100" cy="100" r="11"/><circle cx="305" cy="200" r="13"/></g>
+  <path d="M305 80 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#0066FF" fill-opacity=".5"/>
+</svg>

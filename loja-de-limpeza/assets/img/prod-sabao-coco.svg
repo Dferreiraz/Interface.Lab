@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração de sabão de coco">
+  <rect width="400" height="300" fill="#fffbeb"/>
+  <circle cx="200" cy="150" r="110" fill="#fff" fill-opacity=".7"/>
+  <g transform="translate(95 120)">
+    <rect x="0" y="20" width="140" height="70" rx="16" fill="#FDE68A"/>
+    <rect x="0" y="20" width="140" height="26" rx="13" fill="#FCD34D"/>
+    <text x="70" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#92400e">SABÃO</text>
+    <text x="70" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#b45309">de coco</text>
+  </g>
+  <g transform="translate(250 105)">
+    <circle cx="40" cy="50" r="42" fill="#8B5A2B"/>
+    <circle cx="40" cy="50" r="42" fill="none" stroke="#6b4420" stroke-width="3"/>
+    <circle cx="26" cy="40" r="5" fill="#5c3a1a"/>
+    <circle cx="52" cy="38" r="5" fill="#5c3a1a"/>
+    <path d="M26 62 q14 10 28 0" fill="none" stroke="#5c3a1a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M40 8 C52 -14 76 -10 82 6 C68 6 54 10 40 8 Z" fill="#22C55E"/>
+  </g>
+  <g fill="#FACC15" fill-opacity=".5"><circle cx="110" cy="80" r="10"/><circle cx="320" cy="220" r="8"/></g>
+</svg>

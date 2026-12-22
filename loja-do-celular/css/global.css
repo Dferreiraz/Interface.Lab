@@ -102,3 +102,18 @@ h4 {
         scroll-behavior: auto !important;
     }
 }
+
+/* ---------- Selo de conteúdo fictício ---------- */
+.demo-badge {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: var(--yellow);
+    color: var(--black);
+    font-family: var(--font-label);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    vertical-align: middle;
+}

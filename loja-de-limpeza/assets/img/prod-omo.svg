@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração de sabão líquido para roupas">
+  <rect width="400" height="300" fill="#fff7ed"/>
+  <circle cx="200" cy="150" r="110" fill="#fff" fill-opacity=".7"/>
+  <g transform="translate(135 60)">
+    <path d="M14 60 H116 L106 200 H24 Z" fill="#F97316"/>
+    <rect x="18" y="48" width="94" height="16" rx="6" fill="#c2410c"/>
+    <rect x="32" y="28" width="66" height="24" rx="4" fill="#ea580c"/>
+    <rect x="50" y="14" width="30" height="16" rx="4" fill="#9a3412"/>
+    <rect x="26" y="98" width="78" height="70" rx="8" fill="#fff" fill-opacity=".92"/>
+    <text x="65" y="126" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#c2410c">LAVAR</text>
+    <text x="65" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#F97316">roupas</text>
+  </g>
+  <g fill="#F97316" fill-opacity=".3"><circle cx="105" cy="205" r="12"/><circle cx="300" cy="95" r="10"/></g>
+  <path d="M300 200 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#0066FF" fill-opacity=".4"/>
+</svg>

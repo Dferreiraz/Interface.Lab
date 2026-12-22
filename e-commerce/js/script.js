@@ -87,6 +87,7 @@ cepInput.addEventListener('blur', () => {
 });
 
 // Previne o envio real do formulário para demonstração
+// Validação simulada para demo: apenas o required nativo do HTML (CPF não é validado).
 form.addEventListener('submit', (event) => {
     event.preventDefault();
     alert('Formulário enviado com sucesso! (Simulação)');

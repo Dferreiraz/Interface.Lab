@@ -10,7 +10,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/JavaScript-ES6%2B-yellow?style=flat&logo=javascript&logoColor=black" alt="JavaScript ES6+">
   <img src="https://img.shields.io/badge/UI%2FUX-Design%20Web-8A2BE2" alt="UI/UX">
   <img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-orange" alt="Status">
@@ -119,7 +118,6 @@ As seguintes tecnologias são utilizadas no desenvolvimento dos projetos.
 
 - **HTML5** — Estruturação semântica e organização do conteúdo.
 - **CSS3** — Estilização, layouts, animações e design responsivo.
-- **Tailwind CSS** — Utilitários de estilização e prototipação rápida.
 - **JavaScript ES6+** — Lógica, manipulação do DOM e interatividade.
 - **Fetch API** — Comunicação com APIs externas e obtenção de dados.
 

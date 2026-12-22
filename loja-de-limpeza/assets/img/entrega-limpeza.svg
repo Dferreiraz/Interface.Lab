@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Caminhão de entrega">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#eef5ff"/><stop offset="100%" stop-color="#d7e6ff"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="640" cy="120" r="60" fill="#FACC15" fill-opacity=".25"/>
+  <path d="M0 400 H800" stroke="#9db8e0" stroke-width="3"/>
+  <g transform="translate(120 180)">
+    <!-- caçamba -->
+    <rect x="0" y="0" width="330" height="180" rx="14" fill="#0066FF"/>
+    <rect x="14" y="14" width="302" height="152" rx="10" fill="#fff" fill-opacity=".14"/>
+    <text x="165" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#fff">ENTREGA</text>
+    <text x="165" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" letter-spacing="4" fill="#cfe2ff">EXPRESSA</text>
+    <!-- cabine -->
+    <path d="M330 40 H440 L500 110 V180 H330 Z" fill="#0047b3"/>
+    <path d="M352 58 H430 L468 110 H352 Z" fill="#cfe2ff"/>
+    <rect x="480" y="120" width="24" height="18" rx="4" fill="#FACC15"/>
+    <!-- rodas -->
+    <circle cx="90" cy="190" r="44" fill="#1f2937"/><circle cx="90" cy="190" r="20" fill="#9ca3af"/>
+    <circle cx="280" cy="190" r="44" fill="#1f2937"/><circle cx="280" cy="190" r="20" fill="#9ca3af"/>
+    <circle cx="430" cy="190" r="44" fill="#1f2937"/><circle cx="430" cy="190" r="20" fill="#9ca3af"/>
+  </g>
+  <g stroke="#0066FF" stroke-opacity=".3" stroke-width="3" stroke-linecap="round">
+    <path d="M80 160 h50M60 190 h50M100 220 h40"/>
+    <path d="M700 300 h60M720 330 h50M690 360 h60"/>
+  </g>
+</svg>

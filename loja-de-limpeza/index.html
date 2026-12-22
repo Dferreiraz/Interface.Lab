@@ -11,10 +11,12 @@
 </head>
 
 <body>
+
+    <!-- Links de demonstração: href="javascript:void(0)" não navega (projeto sem rotas/backend) -->
     <!-- Header -->
     <header class="header">
         <div class="container header-content">
-            <a href="#" class="logo">Loja de Limpeza</a>
+            <a href="javascript:void(0)" class="logo">Loja de Limpeza</a>
             <nav class="nav" id="primary-nav">
                 <a href="#sobre">Sobre</a>
                 <a href="#produtos">Produtos</a>
@@ -45,7 +47,7 @@
                 </div>
             </div>
             <div class="hero-image">
-                <div class="image-placeholder"></div>
+                <img class="image-placeholder" src="./assets/img/hero-limpeza.svg" alt="Produtos de limpeza">
             </div>
         </div>
     </section>
@@ -54,7 +56,7 @@
     <section id="sobre" class="sobre">
         <div class="container sobre-content">
             <div class="sobre-image">
-                <div class="image-placeholder"></div>
+                <img class="image-placeholder" src="./assets/img/sobre-limpeza.svg" alt="Prateleira com produtos de limpeza">
             </div>
             <div class="sobre-text">
                 <h2>Qualidade que você sente, economia que você vê.</h2>
@@ -65,7 +67,7 @@
                 <div class="beneficios">
                     <div class="beneficio">
                         <div class="beneficio-icon">
-                            <div class="icon-placeholder"></div>
+                            <div class="icon-placeholder">💰</div>
                         </div>
                         <div class="beneficio-content">
                             <h3>Preço acessível</h3>
@@ -74,7 +76,7 @@
                     </div>
                     <div class="beneficio">
                         <div class="beneficio-icon">
-                            <div class="icon-placeholder"></div>
+                            <div class="icon-placeholder">🧴</div>
                         </div>
                         <div class="beneficio-content">
                             <h3>Variedade de produtos</h3>
@@ -83,7 +85,7 @@
                     </div>
                     <div class="beneficio">
                         <div class="beneficio-icon">
-                            <div class="icon-placeholder"></div>
+                            <div class="icon-placeholder">🚚</div>
                         </div>
                         <div class="beneficio-content">
                             <h3>Atendimento rápido</h3>
@@ -106,7 +108,7 @@
             <div class="produtos-grid">
                 <div class="produto-card">
                     <div class="produto-image">
-                        <div class="image-placeholder"></div>
+                        <img class="image-placeholder" src="./assets/img/prod-desinfetante.svg" alt="Desinfetante">
                     </div>
                     <h3>Desinfetante</h3>
                     <p>Fragrância e limpeza que duram todo o dia na sua casa</p>
@@ -114,7 +116,7 @@
 
                 <div class="produto-card">
                     <div class="produto-image">
-                        <div class="image-placeholder"></div>
+                        <img class="image-placeholder" src="./assets/img/prod-agua-sanitaria.svg" alt="Água sanitária">
                     </div>
                     <h3>Água Sanitária</h3>
                     <p>Limpeza e desinfecção profunda</p>
@@ -122,7 +124,7 @@
 
                 <div class="produto-card">
                     <div class="produto-image">
-                        <div class="image-placeholder"></div>
+                        <img class="image-placeholder" src="./assets/img/prod-cloro.svg" alt="Cloro">
                     </div>
                     <h3>Cloro</h3>
                     <p>Poder de limpeza</p>
@@ -130,7 +132,7 @@
 
                 <div class="produto-card">
                     <div class="produto-image">
-                        <div class="image-placeholder"></div>
+                        <img class="image-placeholder" src="./assets/img/prod-acessorios.svg" alt="Acessórios de limpeza">
                     </div>
                     <h3>Acessórios</h3>
                     <p>Lixeiras, Rodos e mais</p>
@@ -138,7 +140,7 @@
 
                 <div class="produto-card">
                     <div class="produto-image">
-                        <div class="image-placeholder"></div>
+                        <img class="image-placeholder" src="./assets/img/prod-alcool.svg" alt="Álcool perfumado">
                     </div>
                     <h3>Álcool Perfumado</h3>
                     <p>Higiene com aromas suaves</p>
@@ -146,7 +148,7 @@
 
                 <div class="produto-card">
                     <div class="produto-image">
-                        <div class="image-placeholder"></div>
+                        <img class="image-placeholder" src="./assets/img/prod-omo.svg" alt="Sabão líquido para roupas">
                     </div>
                     <h3>Omo Líquido</h3>
                     <p>Cuidado total com suas roupas</p>
@@ -154,7 +156,7 @@
 
                 <div class="produto-card">
                     <div class="produto-image">
-                        <div class="image-placeholder"></div>
+                        <img class="image-placeholder" src="./assets/img/prod-amaciante.svg" alt="Amaciante">
                     </div>
                     <h3>Amaciante</h3>
                     <p>Maciez e perfume</p>
@@ -162,7 +164,7 @@
 
                 <div class="produto-card">
                     <div class="produto-image">
-                        <div class="image-placeholder"></div>
+                        <img class="image-placeholder" src="./assets/img/prod-sabao-coco.svg" alt="Sabão de coco">
                     </div>
                     <h3>Sabão de Coco</h3>
                     <p>Cuidado natural</p>
@@ -190,7 +192,7 @@
                 </ul>
             </div>
             <div class="entrega-image">
-                <div class="image-placeholder"></div>
+                <img class="image-placeholder" src="./assets/img/entrega-limpeza.svg" alt="Entrega rápida">
             </div>
         </div>
     </section>
@@ -199,14 +201,14 @@
     <section id="localizacao" class="localizacao">
         <div class="container localizacao-content">
             <div class="localizacao-mapa">
-                <div class="mapa-placeholder">Mapa ilustrativo</div>
+                <img class="mapa-placeholder" src="./assets/img/mapa-limpeza.svg" alt="Mapa da localização da loja">
             </div>
             <div class="localizacao-info">
                 <h2>Onde estamos</h2>
                 <p>Visite nossa loja física e conheça toda a nossa variedade de perto</p>
 
                 <div class="endereco">
-                    <div class="icon-placeholder small"></div>
+                    <div class="icon-placeholder small">📍</div>
                     <span>Av. Exemplo, 1000 - Centro, Cidade Exemplo/SP</span>
                 </div>
 
@@ -216,7 +218,7 @@
                     <p class="horario-text">Sábado e feriados: 08:00 - 14:00</p>
                 </div>
 
-                <a href="#" class="btn btn-outline">Ver localização</a>
+                <a href="javascript:void(0)" class="btn btn-outline">Ver localização</a>
             </div>
         </div>
     </section>
@@ -229,8 +231,8 @@
                 WhatsApp</p>
             <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer"
                 class="btn btn-whatsapp">
-            <span class="whatsapp-icon"></span>
-            WhatsApp: (00) 0000-0000
+            <span class="whatsapp-icon">💬</span>
+            WhatsApp: (00) 0000-0000 <span class="demo-badge">DEMO</span>
             </a>
         </div>
     </section>
@@ -242,8 +244,8 @@
                 <h3>Loja de Limpeza</h3>
                 <p>Atacado e varejo para sua casa ou empresa. Compromisso com a qualidade e frescor em cada gota.</p>
                 <div class="footer-social">
-                    <a href="#" class="social-icon"></a>
-                    <a href="#" class="social-icon"></a>
+                    <a href="javascript:void(0)" class="social-icon">📷</a>
+                    <a href="javascript:void(0)" class="social-icon">📘</a>
                 </div>
             </div>
 
@@ -256,16 +258,16 @@
 
             <div class="footer-links">
                 <h4>Legal</h4>
-                <a href="#">Privacidade</a>
-                <a href="#">Termos</a>
+                <a href="javascript:void(0)">Privacidade</a>
+                <a href="javascript:void(0)">Termos</a>
             </div>
 
             <div class="footer-contato">
                 <h4>Contato</h4>
-                <a href="#" rel="noopener noreferrer">
+                <a href="javascript:void(0)" rel="noopener noreferrer">
                     <p>@lojadelimpeza</p>
                 </a>
-                <p>(00) 0000-0000</p>
+                <p>(00) 0000-0000 <span class="demo-badge">DEMO</span></p>
             </div>
         </div>
 

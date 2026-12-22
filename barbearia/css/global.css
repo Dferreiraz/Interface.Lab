@@ -173,6 +173,12 @@ img {
 .img-placeholder svg {
   opacity: 0.3;
 }
+
+/* Imagens reais substituindo os placeholders */
+img.img-placeholder {
+  display: block;
+  object-fit: cover;
+}
  
 /* Scrollbar */
 ::-webkit-scrollbar { width: 6px; }
