@@ -8,89 +8,82 @@
     <title>Loja de Limpeza - Produtos de Limpeza</title>
     <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg">
     <link rel="stylesheet" href="../dist/output.css">
-    <link rel="stylesheet" href="./css/styles.css">
 </head>
 
-<body>
+<body class="tw-page overflow-x-hidden font-['Segoe_UI',Tahoma,Geneva,Verdana,sans-serif] leading-relaxed text-[#1f2937]">
 
     <!-- Links de demonstração: href="javascript:void(0)" não navega (projeto sem rotas/backend) -->
     <!-- Header -->
-    <header class="header">
-        <div class="container header-content">
-            <a href="javascript:void(0)" class="logo">Loja de Limpeza</a>
-            <nav class="nav" id="primary-nav">
-                <a href="#sobre">Sobre</a>
-                <a href="#produtos">Produtos</a>
-                <a href="#entrega">Entrega</a>
-                <a href="#localizacao">Localização</a>
-                <a href="#contato">Contato</a>
-                <a href="https://wa.me/5500000000000" class="nav-cta" target="_blank" rel="noopener noreferrer">Fale conosco</a>
+    <header class="fixed inset-x-0 top-0 z-[1000] bg-white py-4 shadow-[0_2px_10px_rgba(0,0,0,0.05)] max-[768px]:py-3">
+        <div class="mx-auto flex w-full max-w-[1200px] items-center justify-between px-5 max-[768px]:flex-nowrap max-[768px]:gap-3 max-[480px]:px-4">
+            <a href="javascript:void(0)" class="text-2xl font-bold text-limpeza max-[480px]:text-xl">Loja de Limpeza</a>
+            <nav class="flex gap-8 max-[768px]:absolute max-[768px]:left-0 max-[768px]:right-0 max-[768px]:top-full max-[768px]:hidden max-[768px]:w-full max-[768px]:flex-col max-[768px]:gap-0 max-[768px]:border-t max-[768px]:border-[#e5e7eb] max-[768px]:bg-white max-[768px]:px-4 max-[768px]:pb-4 max-[768px]:pt-2 max-[768px]:shadow-[0_12px_24px_rgba(0,0,0,0.08)] max-[768px]:[&.open]:flex" id="primary-nav">
+                <a href="#sobre" class="font-medium text-[#1f2937] transition-colors hover:text-limpeza max-[768px]:flex max-[768px]:min-h-12 max-[768px]:items-center max-[768px]:border-b max-[768px]:border-[#e5e7eb]">Sobre</a>
+                <a href="#produtos" class="font-medium text-[#1f2937] transition-colors hover:text-limpeza max-[768px]:flex max-[768px]:min-h-12 max-[768px]:items-center max-[768px]:border-b max-[768px]:border-[#e5e7eb]">Produtos</a>
+                <a href="#entrega" class="font-medium text-[#1f2937] transition-colors hover:text-limpeza max-[768px]:flex max-[768px]:min-h-12 max-[768px]:items-center max-[768px]:border-b max-[768px]:border-[#e5e7eb]">Entrega</a>
+                <a href="#localizacao" class="font-medium text-[#1f2937] transition-colors hover:text-limpeza max-[768px]:flex max-[768px]:min-h-12 max-[768px]:items-center max-[768px]:border-b max-[768px]:border-[#e5e7eb]">Localização</a>
+                <a href="#contato" class="font-medium text-[#1f2937] transition-colors hover:text-limpeza max-[768px]:flex max-[768px]:min-h-12 max-[768px]:items-center max-[768px]:border-b max-[768px]:border-[#e5e7eb]">Contato</a>
+                <a href="https://wa.me/5500000000000" class="hidden max-[768px]:mt-3 max-[768px]:flex max-[768px]:items-center max-[768px]:justify-center max-[768px]:rounded-lg max-[768px]:bg-limpeza max-[768px]:px-6 max-[768px]:py-3 max-[768px]:font-semibold max-[768px]:text-white" target="_blank" rel="noopener noreferrer">Fale conosco</a>
             </nav>
-            <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" class="btn btn-primary header-cta">Fale conosco</a>
-            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-nav">
-                <span></span>
-                <span></span>
-                <span></span>
+            <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-lg bg-limpeza px-6 py-3 text-sm font-semibold text-white transition-all hover:bg-limpeza-dark max-[768px]:hidden">Fale conosco</a>
+            <button class="menu-toggle group ml-auto hidden h-11 w-11 flex-col justify-center gap-[5px] rounded-lg border border-[rgba(0,102,255,0.35)] bg-transparent p-2.5 max-[768px]:flex" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-nav">
+                <span class="block h-0.5 w-full bg-limpeza transition-transform duration-200 group-aria-expanded:translate-y-[7px] group-aria-expanded:rotate-45"></span>
+                <span class="block h-0.5 w-full bg-limpeza transition-opacity duration-200 group-aria-expanded:opacity-0"></span>
+                <span class="block h-0.5 w-full bg-limpeza transition-transform duration-200 group-aria-expanded:-translate-y-[7px] group-aria-expanded:-rotate-45"></span>
             </button>
         </div>
     </header>
 
     <!-- Hero Section -->
-    <section class="hero">
-        <div class="container hero-content">
-            <div class="hero-text">
-                <span class="hero-badge">LIMPEZA QUE VOCÊ CONFIA</span>
-                <h1>Produtos de limpeza com qualidade e preço justo</h1>
-                <p>Produtos de qualidade no atacado e varejo para sua casa ou empresa.</p>
-                <div class="hero-buttons">
-                    <a href="#produtos" class="btn btn-primary">Ver produtos</a>
-                    <a href="#contato" class="btn btn-outline">Solicitar orçamento</a>
+    <section class="bg-[linear-gradient(135deg,#004B91_0%,#0361ec_100%)] pb-20 pt-[140px] max-[768px]:pb-14 max-[768px]:pt-24">
+        <div class="mx-auto flex w-full max-w-[1200px] items-center gap-[60px] px-5 max-[768px]:flex-col max-[480px]:px-4">
+            <div class="flex-1">
+                <span class="mb-5 inline-block rounded-[20px] bg-limpeza-light px-4 py-1.5 text-xs font-semibold tracking-[1px] text-limpeza">LIMPEZA QUE VOCÊ CONFIA</span>
+                <h1 class="mb-5 text-[48px] leading-[1.2] text-white max-[768px]:text-[clamp(2rem,8vw,2.5rem)] max-[480px]:text-[28px]">Produtos de limpeza com qualidade e preço justo</h1>
+                <p class="mb-[30px] text-lg text-white/90">Produtos de qualidade no atacado e varejo para sua casa ou empresa.</p>
+                <div class="flex gap-4 max-[768px]:flex-wrap max-[480px]:flex-col">
+                    <a href="#produtos" class="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-limpeza px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-limpeza-dark">Ver produtos</a>
+                    <a href="#contato" class="inline-flex min-h-[44px] items-center justify-center rounded-lg border-2 border-limpeza bg-transparent px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-limpeza hover:text-white">Solicitar orçamento</a>
                 </div>
             </div>
-            <div class="hero-image">
-                <img class="image-placeholder" src="./assets/img/hero-limpeza.svg" alt="Produtos de limpeza">
+            <div class="flex-1">
+                <img class="h-[400px] w-full rounded-xl object-cover max-[480px]:h-[240px]" src="./assets/img/hero-limpeza.svg" alt="Produtos de limpeza">
             </div>
         </div>
     </section>
 
     <!-- Sobre Section -->
-    <section id="sobre" class="sobre">
-        <div class="container sobre-content">
-            <div class="sobre-image">
-                <img class="image-placeholder" src="./assets/img/sobre-limpeza.svg" alt="Prateleira com produtos de limpeza">
+    <section id="sobre" class="bg-white py-[100px] max-[768px]:py-16">
+        <div class="mx-auto flex w-full max-w-[1200px] items-center gap-[60px] px-5 max-[768px]:flex-col max-[480px]:px-4">
+            <div class="flex-1">
+                <img class="h-[300px] w-full rounded-xl object-cover max-[480px]:h-[220px]" src="./assets/img/sobre-limpeza.svg" alt="Prateleira com produtos de limpeza">
             </div>
-            <div class="sobre-text">
-                <h2>Qualidade que você sente, economia que você vê.</h2>
-                <p>Na Loja de Limpeza, focamos em oferecer o melhor custo-benefício do mercado de limpeza. Seja para sua
+            <div class="flex-1">
+                <h2 class="mb-5 text-[36px] leading-[1.3] max-[480px]:text-[26px]">Qualidade que você sente, economia que você vê.</h2>
+                <p class="mb-10 text-limpeza-muted">Na Loja de Limpeza, focamos em oferecer o melhor custo-benefício do mercado de limpeza. Seja para sua
                     residência ou para grandes demandas comerciais, nosso modelo de atacado e varejo garante que você
                     nunca pague a mais pela higiene do seu ambiente.</p>
 
-                <div class="beneficios">
-                    <div class="beneficio">
-                        <div class="beneficio-icon">
-                            <div class="icon-placeholder">💰</div>
-                        </div>
-                        <div class="beneficio-content">
-                            <h3>Preço acessível</h3>
-                            <p>Economia real em cada saída de compra</p>
+                <div class="flex flex-col gap-6">
+                    <div class="flex items-start gap-4">
+                        <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-limpeza-light text-[22px]">💰</div>
+                        <div>
+                            <h3 class="mb-1 text-lg">Preço acessível</h3>
+                            <p class="text-sm text-limpeza-muted">Economia real em cada saída de compra</p>
                         </div>
                     </div>
-                    <div class="beneficio">
-                        <div class="beneficio-icon">
-                            <div class="icon-placeholder">🧴</div>
-                        </div>
-                        <div class="beneficio-content">
-                            <h3>Variedade de produtos</h3>
-                            <p>De produtos químicos a limpeza pesada</p>
+                    <div class="flex items-start gap-4">
+                        <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-limpeza-light text-[22px]">🧴</div>
+                        <div>
+                            <h3 class="mb-1 text-lg">Variedade de produtos</h3>
+                            <p class="text-sm text-limpeza-muted">De produtos químicos a limpeza pesada</p>
                         </div>
                     </div>
-                    <div class="beneficio">
-                        <div class="beneficio-icon">
-                            <div class="icon-placeholder">🚚</div>
-                        </div>
-                        <div class="beneficio-content">
-                            <h3>Atendimento rápido</h3>
-                            <p>Agilidade desde o pedido até a entrega final</p>
+                    <div class="flex items-start gap-4">
+                        <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-limpeza-light text-[22px]">🚚</div>
+                        <div>
+                            <h3 class="mb-1 text-lg">Atendimento rápido</h3>
+                            <p class="text-sm text-limpeza-muted">Agilidade desde o pedido até a entrega final</p>
                         </div>
                     </div>
                 </div>
@@ -99,183 +92,182 @@
     </section>
 
     <!-- Produtos Section -->
-    <section id="produtos" class="produtos">
-        <div class="container">
-            <div class="produtos-header">
-                <h2>Nossa Linha de Produtos</h2>
-                <span class="mais-vendidos">MAIS VENDIDOS</span>
+    <section id="produtos" class="bg-limpeza-secondary py-[100px] max-[768px]:py-16">
+        <div class="mx-auto w-full max-w-[1200px] px-5 max-[480px]:px-4">
+            <div class="mb-[50px] flex items-center justify-between max-[768px]:flex-wrap max-[768px]:gap-3">
+                <h2 class="text-[36px] max-[768px]:text-[28px]">Nossa Linha de Produtos</h2>
+                <span class="rounded-[20px] bg-limpeza px-4 py-2 text-xs font-semibold tracking-[1px] text-white">MAIS VENDIDOS</span>
             </div>
 
-            <div class="produtos-grid">
-                <div class="produto-card">
-                    <div class="produto-image">
-                        <img class="image-placeholder" src="./assets/img/prod-desinfetante.svg" alt="Desinfetante">
+            <div class="grid grid-cols-4 gap-6 max-[1024px]:grid-cols-3 max-[768px]:grid-cols-2 max-[480px]:grid-cols-1">
+                <div class="rounded-2xl bg-white p-5 text-center transition duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.1)]">
+                    <div class="mb-4">
+                        <img class="h-[150px] w-full rounded-xl bg-[#eef5ff] object-contain max-[480px]:h-[220px]" src="./assets/img/prod-desinfetante.svg" alt="Desinfetante">
                     </div>
-                    <h3>Desinfetante</h3>
-                    <p>Fragrância e limpeza que duram todo o dia na sua casa</p>
+                    <h3 class="mb-2 text-base">Desinfetante</h3>
+                    <p class="text-sm text-limpeza-muted">Fragrância e limpeza que duram todo o dia na sua casa</p>
                 </div>
 
-                <div class="produto-card">
-                    <div class="produto-image">
-                        <img class="image-placeholder" src="./assets/img/prod-agua-sanitaria.svg" alt="Água sanitária">
+                <div class="rounded-2xl bg-white p-5 text-center transition duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.1)]">
+                    <div class="mb-4">
+                        <img class="h-[150px] w-full rounded-xl bg-[#eef5ff] object-contain max-[480px]:h-[220px]" src="./assets/img/prod-agua-sanitaria.svg" alt="Água sanitária">
                     </div>
-                    <h3>Água Sanitária</h3>
-                    <p>Limpeza e desinfecção profunda</p>
+                    <h3 class="mb-2 text-base">Água Sanitária</h3>
+                    <p class="text-sm text-limpeza-muted">Limpeza e desinfecção profunda</p>
                 </div>
 
-                <div class="produto-card">
-                    <div class="produto-image">
-                        <img class="image-placeholder" src="./assets/img/prod-cloro.svg" alt="Cloro">
+                <div class="rounded-2xl bg-white p-5 text-center transition duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.1)]">
+                    <div class="mb-4">
+                        <img class="h-[150px] w-full rounded-xl bg-[#eef5ff] object-contain max-[480px]:h-[220px]" src="./assets/img/prod-cloro.svg" alt="Cloro">
                     </div>
-                    <h3>Cloro</h3>
-                    <p>Poder de limpeza</p>
+                    <h3 class="mb-2 text-base">Cloro</h3>
+                    <p class="text-sm text-limpeza-muted">Poder de limpeza</p>
                 </div>
 
-                <div class="produto-card">
-                    <div class="produto-image">
-                        <img class="image-placeholder" src="./assets/img/prod-acessorios.svg" alt="Acessórios de limpeza">
+                <div class="rounded-2xl bg-white p-5 text-center transition duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.1)]">
+                    <div class="mb-4">
+                        <img class="h-[150px] w-full rounded-xl bg-[#eef5ff] object-contain max-[480px]:h-[220px]" src="./assets/img/prod-acessorios.svg" alt="Acessórios de limpeza">
                     </div>
-                    <h3>Acessórios</h3>
-                    <p>Lixeiras, Rodos e mais</p>
+                    <h3 class="mb-2 text-base">Acessórios</h3>
+                    <p class="text-sm text-limpeza-muted">Lixeiras, Rodos e mais</p>
                 </div>
 
-                <div class="produto-card">
-                    <div class="produto-image">
-                        <img class="image-placeholder" src="./assets/img/prod-alcool.svg" alt="Álcool perfumado">
+                <div class="rounded-2xl bg-white p-5 text-center transition duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.1)]">
+                    <div class="mb-4">
+                        <img class="h-[150px] w-full rounded-xl bg-[#eef5ff] object-contain max-[480px]:h-[220px]" src="./assets/img/prod-alcool.svg" alt="Álcool perfumado">
                     </div>
-                    <h3>Álcool Perfumado</h3>
-                    <p>Higiene com aromas suaves</p>
+                    <h3 class="mb-2 text-base">Álcool Perfumado</h3>
+                    <p class="text-sm text-limpeza-muted">Higiene com aromas suaves</p>
                 </div>
 
-                <div class="produto-card">
-                    <div class="produto-image">
-                        <img class="image-placeholder" src="./assets/img/prod-omo.svg" alt="Sabão líquido para roupas">
+                <div class="rounded-2xl bg-white p-5 text-center transition duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.1)]">
+                    <div class="mb-4">
+                        <img class="h-[150px] w-full rounded-xl bg-[#eef5ff] object-contain max-[480px]:h-[220px]" src="./assets/img/prod-omo.svg" alt="Sabão líquido para roupas">
                     </div>
-                    <h3>Omo Líquido</h3>
-                    <p>Cuidado total com suas roupas</p>
+                    <h3 class="mb-2 text-base">Omo Líquido</h3>
+                    <p class="text-sm text-limpeza-muted">Cuidado total com suas roupas</p>
                 </div>
 
-                <div class="produto-card">
-                    <div class="produto-image">
-                        <img class="image-placeholder" src="./assets/img/prod-amaciante.svg" alt="Amaciante">
+                <div class="rounded-2xl bg-white p-5 text-center transition duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.1)]">
+                    <div class="mb-4">
+                        <img class="h-[150px] w-full rounded-xl bg-[#eef5ff] object-contain max-[480px]:h-[220px]" src="./assets/img/prod-amaciante.svg" alt="Amaciante">
                     </div>
-                    <h3>Amaciante</h3>
-                    <p>Maciez e perfume</p>
+                    <h3 class="mb-2 text-base">Amaciante</h3>
+                    <p class="text-sm text-limpeza-muted">Maciez e perfume</p>
                 </div>
 
-                <div class="produto-card">
-                    <div class="produto-image">
-                        <img class="image-placeholder" src="./assets/img/prod-sabao-coco.svg" alt="Sabão de coco">
+                <div class="rounded-2xl bg-white p-5 text-center transition duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.1)]">
+                    <div class="mb-4">
+                        <img class="h-[150px] w-full rounded-xl bg-[#eef5ff] object-contain max-[480px]:h-[220px]" src="./assets/img/prod-sabao-coco.svg" alt="Sabão de coco">
                     </div>
-                    <h3>Sabão de Coco</h3>
-                    <p>Cuidado natural</p>
+                    <h3 class="mb-2 text-base">Sabão de Coco</h3>
+                    <p class="text-sm text-limpeza-muted">Cuidado natural</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Entrega Section -->
-    <section id="entrega" class="entrega">
-        <div class="container entrega-content">
-            <div class="entrega-text">
-                <h2>Entrega rápida na sua porta</h2>
-                <p>Atendemos toda a região com agilidade e compromisso. Faça seu pedido pelo WhatsApp e receba
+    <section id="entrega" class="bg-white py-[100px] max-[768px]:py-16">
+        <div class="mx-auto flex w-full max-w-[1200px] items-center gap-[60px] px-5 max-[768px]:flex-col max-[480px]:px-4">
+            <div class="flex-1">
+                <h2 class="mb-5 text-[36px] max-[480px]:text-[26px]">Entrega rápida na sua porta</h2>
+                <p class="mb-[30px] text-limpeza-muted">Atendemos toda a região com agilidade e compromisso. Faça seu pedido pelo WhatsApp e receba
                     com conforto.</p>
-                <ul class="entrega-lista">
-                    <li>
-                        <div class="check-icon"></div>
+                <ul class="flex flex-col gap-4">
+                    <li class="flex items-center gap-3">
+                        <div class="flex h-6 w-6 items-center justify-center rounded-full bg-limpeza text-sm text-white">✓</div>
                         <span>Logística Própria</span>
                     </li>
-                    <li>
-                        <div class="check-icon"></div>
+                    <li class="flex items-center gap-3">
+                        <div class="flex h-6 w-6 items-center justify-center rounded-full bg-limpeza text-sm text-white">✓</div>
                         <span>Entrega Expressa</span>
                     </li>
                 </ul>
             </div>
-            <div class="entrega-image">
-                <img class="image-placeholder" src="./assets/img/entrega-limpeza.svg" alt="Entrega rápida">
+            <div class="flex-1">
+                <img class="h-[300px] w-full rounded-xl object-cover max-[480px]:h-[220px]" src="./assets/img/entrega-limpeza.svg" alt="Entrega rápida">
             </div>
         </div>
     </section>
 
     <!-- Localização Section -->
-    <section id="localizacao" class="localizacao">
-        <div class="container localizacao-content">
-            <div class="localizacao-mapa">
-                <img class="mapa-placeholder" src="./assets/img/mapa-limpeza.svg" alt="Mapa da localização da loja">
+    <section id="localizacao" class="bg-limpeza-secondary py-[100px] max-[768px]:py-16">
+        <div class="mx-auto flex w-full max-w-[1200px] items-stretch gap-[60px] px-5 max-[768px]:flex-col max-[480px]:px-4">
+            <div class="min-h-[400px] flex-1 overflow-hidden rounded-xl max-[768px]:min-h-[300px]">
+                <img class="h-full min-h-[400px] w-full object-cover max-[768px]:min-h-[300px]" src="./assets/img/mapa-limpeza.svg" alt="Mapa da localização da loja">
             </div>
-            <div class="localizacao-info">
-                <h2>Onde estamos</h2>
-                <p>Visite nossa loja física e conheça toda a nossa variedade de perto</p>
+            <div class="flex-1">
+                <h2 class="mb-4 text-[36px] text-white max-[480px]:text-[26px]">Onde estamos</h2>
+                <p class="mb-[30px] text-white">Visite nossa loja física e conheça toda a nossa variedade de perto</p>
 
-                <div class="endereco">
-                    <div class="icon-placeholder small">📍</div>
+                <div class="mb-[30px] flex items-center gap-3 rounded-lg bg-white p-4">
+                    <div class="flex h-6 w-6 items-center justify-center rounded-full bg-limpeza-light text-xs">📍</div>
                     <span>Av. Exemplo, 1000 - Centro, Cidade Exemplo/SP</span>
                 </div>
 
-                <div class="horario">
-                    <h3>Horário de Funcionamento</h3>
-                    <p class="horario-text">Segunda a sexta: 08:00 - 17:30</p>
-                    <p class="horario-text">Sábado e feriados: 08:00 - 14:00</p>
+                <div class="mb-[30px]">
+                    <h3 class="mb-3 text-lg text-white">Horário de Funcionamento</h3>
+                    <p class="text-sm text-white">Segunda a sexta: 08:00 - 17:30</p>
+                    <p class="text-sm text-white">Sábado e feriados: 08:00 - 14:00</p>
                 </div>
 
-                <a href="javascript:void(0)" class="btn btn-outline">Ver localização</a>
+                <a href="javascript:void(0)" class="inline-flex items-center justify-center rounded-lg border-2 border-limpeza bg-transparent px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-limpeza hover:text-white">Ver localização</a>
             </div>
         </div>
     </section>
 
     <!-- Contato Section -->
-    <section id="contato" class="contato">
-        <div class="container contato-content">
-            <h2>Vamos conversar?</h2>
-            <p>Estamos prontos para atender seu pedido ou tirar qualquer dúvida. Clique abaixo e fale direto no nosso
+    <section id="contato" class="bg-[linear-gradient(135deg,#0066FF_0%,#0361ec_100%)] py-[100px] text-center max-[768px]:py-16">
+        <div class="mx-auto w-full max-w-[1200px] px-5 max-[480px]:px-4">
+            <h2 class="mb-4 text-[36px] text-white max-[480px]:text-[26px]">Vamos conversar?</h2>
+            <p class="mx-auto mb-[30px] max-w-[600px] text-white/90">Estamos prontos para atender seu pedido ou tirar qualquer dúvida. Clique abaixo e fale direto no nosso
                 WhatsApp</p>
-            <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer"
-                class="btn btn-whatsapp">
-            <span class="whatsapp-icon">💬</span>
-            WhatsApp: (00) 0000-0000 <span class="demo-badge">DEMO</span>
+            <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2.5 rounded-lg bg-[#25D366] px-8 py-4 text-base font-semibold text-white transition-all duration-300 hover:bg-[#20bd5a]">
+                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-white text-[13px]">💬</span>
+                WhatsApp: (00) 0000-0000 <span class="ml-1.5 inline-block rounded-full bg-limpeza px-2 py-0.5 align-middle text-[10px] font-bold tracking-[0.06em] text-white">DEMO</span>
             </a>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-content">
-            <div class="footer-brand">
-                <h3>Loja de Limpeza</h3>
-                <p>Atacado e varejo para sua casa ou empresa. Compromisso com a qualidade e frescor em cada gota.</p>
-                <div class="footer-social">
-                    <a href="javascript:void(0)" class="social-icon">📷</a>
-                    <a href="javascript:void(0)" class="social-icon">📘</a>
+    <footer class="bg-[#1f2937] pt-[60px] text-white">
+        <div class="mx-auto grid w-full max-w-[1200px] grid-cols-[2fr_1fr_1fr_1fr] gap-10 px-5 pb-10 max-[1024px]:grid-cols-2 max-[768px]:grid-cols-1 max-[768px]:text-center max-[480px]:px-4">
+            <div>
+                <h3 class="mb-4 text-2xl text-limpeza">Loja de Limpeza</h3>
+                <p class="mb-5 text-sm text-white/70">Atacado e varejo para sua casa ou empresa. Compromisso com a qualidade e frescor em cada gota.</p>
+                <div class="flex gap-3 max-[768px]:justify-center">
+                    <a href="javascript:void(0)" class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-base transition-colors hover:bg-limpeza">📷</a>
+                    <a href="javascript:void(0)" class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-base transition-colors hover:bg-limpeza">📘</a>
                 </div>
             </div>
 
-            <div class="footer-links">
-                <h4>Links Rápidos</h4>
-                <a href="#sobre">Sobre</a>
-                <a href="#produtos">Produtos</a>
-                <a href="#contato">Contato</a>
+            <div>
+                <h4 class="mb-5 text-base">Links Rápidos</h4>
+                <a href="#sobre" class="mb-3 block text-sm text-white/70 transition-colors hover:text-limpeza">Sobre</a>
+                <a href="#produtos" class="mb-3 block text-sm text-white/70 transition-colors hover:text-limpeza">Produtos</a>
+                <a href="#contato" class="mb-3 block text-sm text-white/70 transition-colors hover:text-limpeza">Contato</a>
             </div>
 
-            <div class="footer-links">
-                <h4>Legal</h4>
-                <a href="javascript:void(0)">Privacidade</a>
-                <a href="javascript:void(0)">Termos</a>
+            <div>
+                <h4 class="mb-5 text-base">Legal</h4>
+                <a href="javascript:void(0)" class="mb-3 block text-sm text-white/70 transition-colors hover:text-limpeza">Privacidade</a>
+                <a href="javascript:void(0)" class="mb-3 block text-sm text-white/70 transition-colors hover:text-limpeza">Termos</a>
             </div>
 
-            <div class="footer-contato">
-                <h4>Contato</h4>
+            <div>
+                <h4 class="mb-5 text-base">Contato</h4>
                 <a href="javascript:void(0)" rel="noopener noreferrer">
-                    <p>@lojadelimpeza</p>
+                    <p class="mb-2 text-sm text-white/70">@lojadelimpeza</p>
                 </a>
-                <p>(00) 0000-0000 <span class="demo-badge">DEMO</span></p>
+                <p class="mb-2 text-sm text-white/70">(00) 0000-0000 <span class="ml-1.5 inline-block rounded-full bg-limpeza px-2 py-0.5 align-middle text-[10px] font-bold tracking-[0.06em] text-white">DEMO</span></p>
             </div>
         </div>
 
-        <div class="footer-bottom">
-            <div class="container">
-                <p>&copy; 2026 Loja de Limpeza - Limpeza que você confia. Todos direitos reservados.</p>
-                <a href="../index.html" class="back-to-lab">← Voltar ao Interface.Lab</a>
+        <div class="border-t border-white/10 py-5 text-center">
+            <div class="mx-auto w-full max-w-[1200px] px-5 max-[480px]:px-4">
+                <p class="text-sm text-white/50">&copy; 2026 Loja de Limpeza - Limpeza que você confia. Todos direitos reservados.</p>
+                <a href="../index.html" class="mt-2 inline-flex min-h-[44px] items-center gap-1.5 text-[13px] font-semibold text-white/70 transition hover:-translate-y-0.5 hover:text-limpeza">← Voltar ao Interface.Lab</a>
             </div>
         </div>
     </footer>

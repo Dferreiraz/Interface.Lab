@@ -30,7 +30,14 @@ module.exports = {
         'loja-celular': '#f5d800',
         cep: '#38ef7d',
         ecommerce: '#B0CB1F',
-        limpeza: '#0066FF',
+        limpeza: {
+          DEFAULT: '#0066FF',
+          dark: '#0361ec',
+          light: '#68a4ff',
+          secondary: '#004B91',
+          ink: '#1f2937',
+          muted: '#50545c'
+        },
         barbearia: '#F5C518'
       },
       fontFamily: {
