@@ -143,7 +143,7 @@ As seguintes tecnologias são utilizadas no desenvolvimento dos projetos.
 ### Ferramentas
 
 - **Node.js / npm** — Execução do Tailwind CLI e gerenciamento de dependências.
-- **Tailwind CSS CLI** — Compilação do CSS utilitário (`src/input.css` → `dist/output.css`).
+- **Tailwind CSS CLI** — Compilação do CSS utilitário (`src/input.css` → `css/tailwind.css`).
 - **Visual Studio Code** — Ambiente de desenvolvimento.
 - **Git** — Controle de versão.
 - **GitHub** — Hospedagem do código e acompanhamento da evolução do projeto.
@@ -175,14 +175,14 @@ npm run watch:css
 npm run build:css
 ```
 
-O CLI gera `dist/output.css` a partir de `src/input.css` (o `dist/` não é versionado).
+O CLI gera `css/tailwind.css` a partir de `src/input.css`. O CSS compilado é versionado para que o deploy no GitHub Pages o inclua.
 
 ### 4. Abra no navegador
 
 Abra o `index.html` da raiz para acessar o hub, ou o `index.html` de cada projeto.
 Também é possível usar a extensão **Live Server** do VS Code.
 
-> **Observação:** o CSS precisa estar compilado (`dist/output.css`) para as páginas renderizarem corretamente. Projetos que usam APIs externas (ViaCEP) dependem de conexão com a internet.
+> **Observação:** o CSS precisa estar compilado (`css/tailwind.css`) para as páginas renderizarem corretamente. Projetos que usam APIs externas (ViaCEP) dependem de conexão com a internet.
 
 ---
 
@@ -201,8 +201,8 @@ Interface.Lab/
 ├── src/
 │   └── input.css          # entry do Tailwind (@tailwind base/components/utilities)
 │
-├── dist/                  # gerado pelo CLI (não versionado)
-│   └── output.css
+├── css/
+│   └── tailwind.css       # gerado pelo CLI (versionado)
 │
 ├── docs/
 │   └── screenshots/       # capturas desktop e mobile
