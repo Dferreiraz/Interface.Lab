@@ -71,7 +71,7 @@
 
   .tw-page :where(button) {
     cursor: pointer;
-    border: none;
+    border-width: 0;
     background: none;
   }
 
@@ -80,7 +80,7 @@
   }
 
   .tw-page :where(input) {
-    border: none;
+    border-width: 0;
     outline: none;
   }
 }
