@@ -21,7 +21,12 @@ module.exports = {
           muted: '#94a3b8',
           border: '#2a2a3a'
         },
-        fintech: '#9130F4',
+        fintech: {
+          DEFAULT: '#9130F4',
+          dark: '#121139',
+          hover: '#7a20d6',
+          muted: '#a0a0b0'
+        },
         'loja-celular': '#f5d800',
         cep: '#38ef7d',
         ecommerce: '#B0CB1F',

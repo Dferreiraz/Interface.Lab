@@ -39,28 +39,47 @@
     text-decoration: inherit;
   }
 
-  /* Base da demo Consulta de CEP (migrada para utilitários) */
-  .cep-page,
-  .cep-page *,
-  .cep-page *::before,
-  .cep-page *::after {
+  /* Base das demos migradas para utilitários */
+  .tw-page,
+  .tw-page *,
+  .tw-page *::before,
+  .tw-page *::after {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    border-width: 0;
+    border-style: solid;
   }
 
-  .cep-page button,
-  .cep-page :where(input) {
-    font: inherit;
+  .tw-page {
+    -webkit-text-size-adjust: 100%;
   }
 
-  .cep-page :where(button) {
+  .tw-page :where(img, svg, video) {
+    display: block;
+    max-width: 100%;
+  }
+
+  .tw-page :where(a) {
+    color: inherit;
+    text-decoration: inherit;
+  }
+
+  .tw-page :where(ul, ol) {
+    list-style: none;
+  }
+
+  .tw-page :where(button) {
     cursor: pointer;
     border: none;
     background: none;
   }
 
-  .cep-page :where(input) {
+  .tw-page :where(button, input) {
+    font: inherit;
+  }
+
+  .tw-page :where(input) {
     border: none;
     outline: none;
   }
